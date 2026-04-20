@@ -1,0 +1,536 @@
+
+body {
+    font-family: system-ui;
+}
+        .home_counting_cards_slider {
+            background: white;
+            margin-top: 60px;
+            box-shadow: 1px 1px 21px rgba(0, 0, 0, 0.1);
+            border: #ccc solid 1px;
+            height: 170px;
+            overflow: hidden;
+            position: relative;
+            margin: 50px auto;
+            width: 90%;
+        }
+
+        .home_counting_cards_slide-track {
+            display: flex;
+            gap: 20px;
+            animation: home_counting_cards_scroll 30s linear infinite;
+        }
+
+        .home_counting_cards_slide {
+            flex: 0 0 auto;
+            width: 307px;
+            padding: 5px;
+            border-right: 1px solid;
+            border-left: 1px solid;
+        }
+
+        @keyframes home_counting_cards_scroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(calc(-100%));
+                /* Adjust this value for smooth scrolling */
+            }
+        }
+ 
+
+
+/* Second Section Css.... */
+
+.new_home_page_counts_section {
+    display: flex;
+    width: 92%;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    padding: 50px 15px;
+    background-color: #ffffff;
+}
+
+/* Container for Left and Right Parts */
+.new_home_page_counts_container {
+    display: flex;
+    width: 100%;
+    gap: 50px;
+    justify-content: space-between;
+}
+
+/* Left Side Image */
+.new_home_page_counts_left {
+    flex: 1;
+}
+
+.new_home_page_counts_image {
+    width: 100%;
+    height: 380px;
+    filter: drop-shadow(7px 7px 1px #f57c00);
+}
+
+/* Right Side Text, Heading, Button */
+.new_home_page_counts_right {
+    flex: 1.5;
+    color: white;
+}
+
+.new_home_page_counts_heading {
+    font-size: 2.3rem;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.new_home_page_counts_text {
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+    text-align: justify;
+    line-height: 37px;
+    hyphens: auto;
+    color: black;
+}
+
+.new_home_page_counts_button {
+    background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+    color: rgb(255, 255, 255);
+    padding: 12px 72px;
+    font-size: 1.0rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.new_home_page_counts_button:hover {
+    background-color: #cc7a00;
+}
+
+/* Count Stats Section */
+.new_home_page_counts_stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.new_home_page_counts_stat {
+    border-right: 1px solid;
+    border-left: 1px solid;
+    text-align: center;
+    flex: 1;
+    padding: 13px;
+}
+
+.new_home_page_counts_number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+    transition: transform 2s ease-in-out;
+}
+
+.new_home_page_counts_label {
+    font-size: 1rem;
+    color: #bbb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .new_home_page_counts_container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .new_home_page_counts_left,
+    .new_home_page_counts_right {
+        flex: none;
+    }
+
+    .new_home_page_counts_stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .new_home_page_mission_card_left {
+        width: 60%;
+        padding: 16px;
+    }
+
+    .new_home_page_counts_text {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        text-align: justify;
+        line-height: 34px;
+        hyphens: auto;
+        color: black;
+    }
+    .new_home_page_counts_heading {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+        color: black;
+    }
+    .new_home_page_counts_image {
+        width: 100%;
+        height: 300px;
+        filter: drop-shadow(7px 7px 1px #f57c00);
+    }
+}
+
+@media (max-width: 468px) {
+    .new_home_page_counts_text {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        text-align: justify;
+        line-height: 34px;
+        hyphens: auto;
+        color: black;
+    }
+}
+
+.new_home_page_mission_card_left {
+    width: 60%;
+    padding: 15px;
+}
+
+
+
+/* mission vision section CSS  */
+
+
+.risingsun_mission_card_wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    margin-top: 90px;
+    background-color: #f4f4f4;
+    background-image: url("/static/images/home_page/home_vision.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.risingsun_mission_card_wrapper1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    margin-top: 90px;
+    background-color: #f4f4f4;
+    background-image: url("/static/images/home_page/home_mission.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+
+/* Main container */
+.risingsun_mission_card_container {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.0);
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Left Section: Mission */
+.risingsun_mission_card_left {
+    width: 48%;
+    padding: 20px;
+}
+
+/* Right Section: Vision */
+.risingsun_mission_card_right {
+    width: 48%;
+    padding: 20px;
+}
+
+/* Headings */
+.risingsun_mission_card_heading {
+    font-size: 2.2rem;
+    color: rgba(255, 167, 42, 1);
+    margin-bottom: 20px;
+}
+
+/* Text */
+.risingsun_mission_card_text {
+    font-size: 1.8rem;
+    line-height: 30px;
+    color: #ffffff;
+    font-family: none;
+    margin-bottom: 20px;
+    line-height: 41px;
+}
+
+/* Buttons */
+.risingsun_mission_card_buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.risingsun_mission_card_btn {
+    padding: 13px 44px;
+    font-size: 1.4rem;
+    background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.risingsun_mission_card_btn:hover {
+    background-color: #e66a00;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .risingsun_mission_card_container {
+        flex-direction: column;
+    }
+
+    .risingsun_mission_card_left,
+    .risingsun_mission_card_right {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .risingsun_mission_card_heading {
+        font-size: 2rem;
+    }
+
+    .risingsun_mission_card_text {
+        font-size: 1rem;
+        margin-bottom: 20px;
+        line-height: 34px;
+    }
+
+    .risingsun_mission_card_btn {
+        padding: 6px 22px;
+        font-size: 1rem;
+    }
+}
+
+
+
+
+/* why choose us section CSS */
+
+
+.risingsun_extra_cards_section {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    padding: 50px 10px;
+    background-color: #ffffff;
+}
+
+.risingsun_extra_cards_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+    width: 89%;
+}
+
+.risingsun_extra_card {
+    background-color: #fff;
+    border: 2px solid #f57c00;
+    /* Orange border */
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.risingsun_extra_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.risingsun_extra_card_icon {
+    background-color: #f57c00;
+    color: white;
+    font-size: 40px;
+    width: 95px;
+    height: 71px;
+    border-radius: 5px;
+    padding: 20px;
+    /* border-radius: 50%; */
+    /* margin-right: 20px; */
+    margin-left: 123px;
+    margin-top: -40px;
+
+}
+
+.risingsun_extra_card_content {
+    display: flex;
+    flex-direction: column;
+}
+
+.risingsun_extra_card_title {
+    font-size: 1.5rem;
+    margin-top: 23px;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.risingsun_extra_card_text {
+    font-size: 1.4rem;
+    text-align: justify;
+    color: #282828;
+    hyphens: auto;
+    line-height: 34px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .risingsun_extra_cards_container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .risingsun_extra_card_text {
+        font-size: 1.1rem;
+        text-align: justify;
+        color: #282828;
+        hyphens: auto;
+        line-height: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .risingsun_extra_cards_container {
+        grid-template-columns: 1fr;
+    }
+    .risingsun_extra_card_text {
+        font-size: 1.1rem;
+        text-align: justify;
+        color: #282828;
+        hyphens: auto;
+        line-height: 30px;
+    }
+}
+
+
+
+/* Our Value section CSS  */
+
+.risingsun_our_value_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-top: 25px;
+    background-color: #ffffff;
+}
+
+/* Container with 85% width */
+.risingsun_our_value_container {
+    width: 92%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Individual card styling */
+.risingsun_our_value_card {
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+    overflow: hidden;
+    width: 48%;
+    /* Adjust for 2 cards per row */
+    flex-wrap: wrap;
+}
+
+/* Card Image Styling */
+.risingsun_our_value_card_image {
+    flex: 0 0 30%;
+    /* Set image section to 30% width */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+}
+
+.risingsun_our_value_card_image img {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Card Content Styling */
+.risingsun_our_value_card_content {
+    padding: 20px;
+    flex: 1;
+}
+
+.risingsun_our_value_card_heading {
+    font-size: 1.6rem;
+    color: #000000;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.risingsun_our_value_card_text {
+    font-size: 1.4rem;
+    line-height: 1.4;
+    text-align: justify;
+    hyphens: auto;
+    color: #1a1a1a;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .risingsun_our_value_card {
+        width: 100%;
+        /* Stack cards vertically on medium screens */
+        flex-direction: column;
+        margin-bottom: 20px;
+    }
+
+    .risingsun_our_value_card_image {
+        width: 100%;
+        /* Image takes full width on small screens */
+        padding: 10px;
+    }
+
+    .risingsun_our_value_card_content {
+        width: 100%;
+        /* Content takes full width below image */
+    }
+
+    .risingsun_our_value_card_heading {
+        font-size: 1.6rem;
+    }
+
+    .risingsun_our_value_card_text {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .risingsun_our_value_card_heading {
+        font-size: 1.4rem;
+    }
+
+    .risingsun_our_value_card_text {
+        font-size: 1.1rem;
+        line-height: 30px;
+    }
+}
+
+

@@ -1,0 +1,496 @@
+
+/* <!-- RSC About Us Page Top Hero Section CSS --> */
+
+    .RSE_AboutUS_slider-containermain {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f0f0f0;
+        overflow: hidden;
+        margin-bottom: 58px;
+    }
+
+    .RSE_AboutUS_slider-container {
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Slider */
+    .RSE_AboutUS_slider {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .RSE_AboutUS_slide {
+        flex: 0 0 100%;
+        width: 100%;
+        position: relative;
+    }
+
+    /* img */
+    .RSE_AboutUS_slide img {
+        width: 100%;
+        height: auto;
+        max-height: 500px;
+        object-fit: cover;
+    }
+
+    /* Overlay */
+    .RSE_AboutUS_img-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+
+    /* Slide Content */
+    .RSE_AboutUS_slide-content {
+        position: absolute;
+        bottom: 15%;
+        left: 5%;
+        color: white;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+        z-index: 2;
+    }
+
+    .RSE_AboutUS_slide-content h2 {
+        margin: 0;
+        font-size: 3vw;
+    }
+
+    .RSE_AboutUS_slide-content p {
+        margin: 5px 0;
+        line-height: 1.5;
+        font-size: 1.5vw;
+    }
+
+    .RSE_AboutUS_btn {
+        padding: 10px;
+        font-size: 1.2vw;
+        width: 220px;
+        margin: 10px 5px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .RSE_AboutUS_btn-inquire {
+        background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+        color: #fff;
+    }
+
+    .RSE_AboutUS_btn-learnmore {
+        background: #fff;
+        color: #000;
+    }
+
+    /* Responsive Styles */
+    @media screen and (max-width: 1024px) {
+        .RSE_AboutUS_slide-content {
+            bottom: 12%;
+        }
+
+        .RSE_AboutUS_slide-content h2 {
+            font-size: 4vw;
+        }
+
+        .RSE_AboutUS_slide-content p {
+            font-size: 2vw;
+        }
+
+        .RSE_AboutUS_btn {
+            font-size: 1.8vw;
+            width: 140px;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        .RSE_AboutUS_slide img {
+            max-height: 400px;
+        }
+
+        .RSE_AboutUS_slide-content {
+            bottom: 10%;
+        }
+
+        .RSE_AboutUS_slide-content h2 {
+            font-size: 5vw;
+        }
+
+        .RSE_AboutUS_slide-content p {
+            font-size: 2.5vw;
+        }
+
+        .RSE_AboutUS_btn {
+            font-size: 2.5vw;
+            width: 130px;
+        }
+    }
+
+    @media screen and (max-width: 480px) {
+        .RSE_AboutUS_slide img {
+            max-height: 300px;
+        }
+
+        .RSE_AboutUS_slide {
+            flex: 0 0 100%;
+            width: 100%;
+            position: relative;
+            margin-top: 75px;
+        }
+
+        .RSE_AboutUS_slide-content {
+            bottom: 5%;
+        }
+
+        .RSE_AboutUS_slide-content h2 {
+            font-size: 6vw;
+        }
+
+        .RSE_AboutUS_slide-content p {
+            font-size: 2vw;
+        }
+
+        .RSE_AboutUS_btn {
+            font-size: 3.5vw;
+            width: 120px;
+        }
+    }
+
+
+
+
+    .RSE_2nd_counts_section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: -18px;
+        padding: 50px 20px;
+        background-color: #ffffff;
+    }
+
+
+    /* Container for Left and Right Parts */
+    .RSE_2nd_counts_container {
+        display: flex;
+        width: 93%;
+        gap: 50px;
+        margin-top: -45px;
+        justify-content: space-between;
+    }
+
+    /* Left Side Image */
+    .RSE_2nd_counts_left {
+        flex: 1;
+    }
+
+    .RSE_2nd_counts_image {
+        width: 96%;
+        margin-top: 30px;
+        height: 290px;
+        filter: drop-shadow(7px 7px 1px #f57c00);
+    }
+
+    /* Right Side Text, Heading, Button */
+    .RSE_2nd_counts_right {
+        flex: 1.2;
+        color: rgb(0, 0, 0);
+    }
+
+    .RSE_2nd_counts_right_second {
+        flex: 1.2;
+        color: rgb(0, 0, 0);
+    }
+
+    .RSE_2nd_counts_heading {
+        font-size: 28px;
+        margin-bottom: -10px;
+        margin-top: 14px;
+    }
+
+    .RSE_2nd_counts_text {
+        font-size: 24px;
+        margin-bottom: 30px;
+        line-height: 38px;
+    }
+
+    .RSE_2nd_counts_button {
+        background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+        color: white;
+        padding: 12px 72px;
+        font-size: 1.3rem;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.3s;
+    }
+
+    .RSE_2nd_counts_button:hover {
+        background-color: #cc7a00;
+    }
+
+    /* Count Stats Section */
+    .RSE_2nd_counts_stats {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .RSE_2nd_counts_stat {
+        text-align: center;
+        flex: 1;
+    }
+
+    .RSE_2nd_counts_number {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: rgb(0, 0, 0);
+        margin-bottom: 10px;
+        transition: transform 2s ease-in-out;
+    }
+
+    .RSE_2nd_counts_label {
+        font-size: 1rem;
+        color: #000000;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .RSE_2nd_counts_container {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .RSE_2nd_counts_left,
+        .RSE_2nd_counts_right {
+            flex: none;
+        }
+
+        .RSE_2nd_counts_stats {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .RSE_2nd_counts_heading {
+            font-size: 1.6rem;
+            margin-bottom: 18px;
+            margin-top: -6px;
+        }
+
+        .RSE_2nd_counts_text {
+            font-size: 22px;
+            margin-bottom: 30px;
+            text-align: center;
+            hyphens: auto;
+            line-height: 30px;
+        }
+
+        .new_about_us_Apart {
+            font-size: 1.1rem;
+        }
+    }
+
+
+
+.RES_3rd_images_Gallery_wrapper {
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+  position: relative;
+}
+
+.RES_3rd_images_Gallery_slider_container {
+  overflow: hidden;
+  border: 2px solid #000;
+  padding: 5px;
+}
+
+.RES_3rd_images_Gallery_slider {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  scroll-behavior: smooth;
+  overflow-x: auto;
+  gap: 10px;
+  scrollbar-width: none;
+}
+
+.RES_3rd_images_Gallery_slider::-webkit-scrollbar {
+  display: none;
+}
+
+.RES_3rd_images_Gallery_image {
+  min-width: 100%;
+  flex-shrink: 0;
+  object-fit: cover;
+  border: 2px solid black;
+}
+
+@media screen and (min-width: 768px) {
+  .RES_3rd_images_Gallery_image {
+    min-width: calc(100% / 3);
+  }
+}
+
+.RES_3rd_images_Gallery_controls {
+  position: absolute;
+  bottom: -40px;
+  right: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.RES_3rd_images_Gallery_btn {
+  background: white;
+  border: 2px solid black;
+  border-radius: 50%;
+  padding: 12px 19px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.RES_3rd_images_Gallery_btn:hover {
+  background: #ddd;
+}
+
+  
+
+
+
+    
+/* What Sets Us Apart Section CSS  */
+
+.RSE_about_us_section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    padding: 50px 20px;
+    background-color: #ffffff;
+}
+
+/* Container for Left and Right Parts */
+.RSE_about_us_container {
+    display: flex;
+    width: 93%;
+    gap: 50px;
+    margin-top: -45px;
+    justify-content: space-between;
+}
+
+/* Left Side Image */
+.RSE_about_us_left {
+    flex: 1;
+}
+
+.RSE_about_us_image {
+    width: 96%;
+    margin-top: 30px;
+    height: 322px;
+    filter: drop-shadow(7px 7px 1px #f57c00);
+}
+
+/* Right Side Text, Heading, Button */
+.RSE_about_us_right {
+    flex: 1.2;
+    color: rgb(0, 0, 0);
+}
+
+.RSE_about_us_right_second {
+    flex: 1.2;
+    color: rgb(0, 0, 0);
+}
+
+.RSE_about_us_heading {
+    font-size: 28px;
+    margin-bottom: -10px;
+    margin-top: 18px;
+}
+
+.RSE_about_us_text {
+    font-size: 24px;
+    margin-bottom: 30px;
+    line-height: 34px;
+}
+
+.RSE_about_us_button {
+    background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+    color: white;
+    padding: 12px 72px;
+    font-size: 1.3rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.RSE_about_us_button:hover {
+    background-color: #cc7a00;
+}
+
+/* Count Stats Section */
+.RSE_about_us_stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.RSE_about_us_stat {
+    text-align: center;
+    flex: 1;
+}
+
+.RSE_about_us_number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    margin-bottom: 10px;
+    transition: transform 2s ease-in-out;
+}
+
+.RSE_about_us_label {
+    font-size: 1rem;
+    color: #000000;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .RSE_about_us_container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .RSE_about_us_left,
+    .RSE_about_us_right {
+        flex: none;
+    }
+
+    .RSE_about_us_stats {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .RSE_about_us_heading {
+        font-size: 1.6rem;
+        margin-bottom: 18px;
+        margin-top: -6px;
+    }
+    .RSE_about_us_text {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        text-align: justify;
+        hyphens: auto;
+        line-height: 30px;
+    }
+    .new_about_us_Apart{
+        font-size: 1.1rem;
+
+    }
+}
+  

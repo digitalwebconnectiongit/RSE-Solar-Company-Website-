@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="icon" type="image/x-icon" href="{% static 'images/titleLogo.png' %}">
+    <title>REVIEWS | RISING SUN ELECTRIC | Solar EPC | Solar System Mumbai | Solar PV</title>
+    <style>
+        body {
+            font-family: system-ui;
+        }
+    </style>
+    <link rel="stylesheet" href="{% static '/css/review_page.css' %}">
+</head>
+
+<body>
+    <span>
+        <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+            <img style="width: 30px; margin: 7px;" src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png"
+                alt="LinkedIn">
+        </a>
+    </span>
+
+    <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img style="width: 30px;margin: 7px;"
+                src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+    </div>
+
+ 
+
+    <!-- Navbar -->
+
+    <nav class="risingsun-navbar">
+        <div class="risingsun-navbar-logo">
+            <a href="/">
+                <img src="https://static.wixstatic.com/media/a2a66b_c44b8f1b69aa45718fc476023b22d8fc~mv2.png/v1/fill/w_206,h_105,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rising_edited.png"
+                    alt="Logo">
+            </a>
+        </div>
+        <button class="risingsun-navbar-toggle" aria-label="Toggle Menu">
+            ☰
+        </button>
+        <ul class="risingsun-menu">
+            <li><a href="/">Home</a></li>
+            <li class="dropdown">
+                <a href="">About Us</a>
+                <ul class="risingsun-dropdown">
+                    <li><a href="about_us">ABOUT US</a></li>
+                    <li><a href="why_rising_sun">WHY RISING SUN</a></li>
+                    <li><a href="review_page">CUSTOMER REVIEWS</a></li>
+                    <li><a href="careers">CAREERS</a></li>
+                    <li><a href="certified_installer_page">REC CERTIFIED </a></li>
+
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a>Services</a>
+                <ul class="risingsun-dropdown">
+                    <li><a href="Industrial_service">Industrial Solar Solutions</a></li>
+                    <li><a href="Commercial_Solar_Solutions">Commercial Solar Solutions</a></li>
+                    <li><a href="Residential_Solar_Solutions">Residential Solar Solutions</a></li>
+
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="">Solar</a>
+                <ul class="risingsun-dropdown">
+                    <li><a href="on_grid_system">ON GRID SYSTEM</a></li>
+                    <li><a href="our_guarantee_page">OUR PROMISE</a></li>
+                </ul>
+            </li>
+            <li><a href="blogs">Blogs</a></li>
+            <li class="dropdown">
+                <a href="">Support</a>
+                <ul class="risingsun-dropdown">
+                    <li><a href="faq">FAQS</a></li>
+                    <li><a href="learning_center">SOLAR INSIGHTS</a></li>
+                </ul>
+            </li>
+            <li><a href="projects">Projects</a></li>
+            <li><a style="background: #242456; color: white; padding: 10px 20px;" href="contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- JavaScript for Responsive Menu -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menu = document.querySelector('.risingsun-menu');
+            const toggleButton = document.querySelector('.risingsun-navbar-toggle');
+
+            toggleButton.addEventListener('click', () => {
+                menu.classList.toggle('active');
+            });
+
+            // Close the menu if clicking outside
+            document.addEventListener('click', (event) => {
+                if (!menu.contains(event.target) && !toggleButton.contains(event.target)) {
+                    menu.classList.remove('active');
+                }
+            });
+        });
+    </script>
+
+
+
+
+    <!-- thirt section CSS -->
+    <style>
+        /* Container */
+        .risingsun-slider-containermain {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f0f0;
+            overflow: hidden;
+            margin-bottom: 58px;
+        }
+
+        .risingsun-slider-container {
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Slider */
+        .risingsun-slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .risingsun-slide {
+            flex: 0 0 100%;
+            width: 100%;
+            position: relative;
+        }
+
+        /* img */
+        .risingsun-slide img {
+            width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: cover;
+        }
+
+        /* Overlay */
+        .risingsun-img-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+
+        /* Slide Content */
+        .risingsun-slide-content {
+            position: absolute;
+            bottom: 15%;
+            left: 5%;
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+            z-index: 2;
+        }
+
+        .risingsun-slide-content h2 {
+            margin: 0;
+            font-size: 3vw;
+        }
+
+        .risingsun-slide-content p {
+            margin: 5px 0;
+            line-height: 1.5;
+            font-size: 1.5vw;
+        }
+
+        .risingsun-btn {
+            padding: 10px;
+            font-size: 1.2vw;
+            width: 220px;
+            margin: 10px 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .risingsun-btn-inquire {
+            background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+            color: #fff;
+        }
+
+        .risingsun-btn-learnmore {
+            background: #fff;
+            color: #000;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 1024px) {
+            .risingsun-slide-content {
+                bottom: 12%;
+            }
+
+            .risingsun-slide-content h2 {
+                font-size: 4vw;
+            }
+
+            .risingsun-slide-content p {
+                font-size: 2vw;
+            }
+
+            .risingsun-btn {
+                font-size: 1.8vw;
+                width: 140px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .risingsun-slide img {
+                max-height: 400px;
+            }
+
+            .risingsun-slide-content {
+                bottom: 10%;
+            }
+
+            .risingsun-slide-content h2 {
+                font-size: 5vw;
+            }
+
+            .risingsun-slide-content p {
+                font-size: 2.5vw;
+            }
+
+            .risingsun-btn {
+                font-size: 2.5vw;
+                width: 130px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .risingsun-slide img {
+                max-height: 300px;
+            }
+
+            .risingsun-slide {
+                flex: 0 0 100%;
+                width: 100%;
+                position: relative;
+                margin-top: 75px;
+            }
+
+            .risingsun-slide-content {
+                bottom: 5%;
+            }
+
+            .risingsun-slide-content h2 {
+                font-size: 6vw;
+            }
+
+            .risingsun-slide-content p {
+                font-size: 2vw;
+            }
+
+            .risingsun-btn {
+                font-size: 3.5vw;
+                width: 120px;
+            }
+        }
+    </style>
+
+
+
+    <!-- /* We Eran Trust Section CSS  */ -->
+
+    <section class="Risingsun_counts_section" style='margin-top: 74px;'>
+        <div class="Risingsun_counts_container">
+            <!-- Left Image and Text Section -->
+            <div class="Risingsun_counts_left">
+                <img src="https://solarsquare.in/blog/wp-content/uploads/2024/10/SNN-Raj-Greenbay-1024x575.jpg"
+                    alt="Construction Image" class="Risingsun_counts_image">
+            </div>
+            <!-- Right Content Section -->
+            <div class="Risingsun_counts_right">
+                <h2 class="Risingsun_counts_heading"><span style='color: #ff9900'>We Earn Trust</span> , One Customer at
+                    a Time </h2>
+                <p class="Risingsun_counts_text" style="margin-top: -4px;">
+                    At Rising Sun Electric, our customers are at the heart of everything we do. Our success is
+                    built on a steadfast commitment to making you our top priority, exceeding your expectations,
+                    and treating you with the utmost respect. We understand that the foundation of a thriving business
+                    lies in happy, satisfied customers. You are the reason we exist—our lifeblood.
+                </p>
+
+                <p class="Risingsun_counts_text">
+                    Every customer, whether past, present, or future, holds our unwavering attention.
+                    We see our relationship with you as a partnership for life,
+                    and we strive to deliver excellence at every touchpoint.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <div  class="review_page_lastsection">
+        <p class="Risingsun_counts_text">
+            Every customer, whether past, present, or future, holds our unwavering attention.
+            We see our relationship with you as a partnership for life,
+            and we strive to deliver excellence at every touchpoint.
+        </p>
+        <p class="Risingsun_counts_text">
+            Open and transparent communication is at the core of our values. We actively welcome your opinions,
+            suggestions, and reviews, knowing they help shape who we are, refine our services,
+            and fuel our growth. Your feedback inspires us to continue raising the bar.
+        </p>
+        <p class="Risingsun_counts_text">
+            We invite you to share your experiences with Rising Sun Electric.
+            Your input not only guides us but also helps others make informed decisions.
+            Together, let’s light up the future, one solar solution at a time.
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <div style="width: 85%; margin: 0 auto;text-align: center;margin-top: 55px;margin-bottom: 50px;">
+        <a style="font-size: 22px;
+    margin-right: 39px;
+    margin-top: 24px;
+    font-weight: 600;
+    color: #171b50;">Users Reviews</a>
+    </div>
+
+
+
+    <!-- Review Cards -->
+    <div class="all_review_container">
+        {% for review in all_review %}
+        <div class="all_review_card" onclick="openReviewPopup()">
+            <div class="all_review_username">{{ review.user_name }}</div>
+            <p style="font-size: 14px; color: blue; margin-top: 3px;">{{ review.date }}</p>
+            <div class="all_review_stars">
+                {% for i in range %}
+                {% if i <= review.reviews %} <span class="star">&#9733;</span>
+                    {% else %}
+                    <span class="star-empty">&#9734;</span>
+                    {% endif %}
+                    {% endfor %}
+            </div>
+            <div class="all_review_reviews">{{ review.comment_text|truncatewords:12 }}</div>
+        </div>
+        {% endfor %}
+    </div>
+    <div style="width: 85%; margin: 0 auto; text-align: right; margin-top: 21px;">
+        <a href="javascript:void(0);" onclick="openReviewPopup()"
+            style="font-size: 22px; margin-right: 21px; margin-top: 24px; font-weight: 600; color: #171b50;">
+            View More ...
+        </a>
+    </div>
+
+    <!-- Popup Modal -->
+    <div id="all_review_popup" class="all_review_popup_hidden">
+        <div class="all_review_popup_content">
+            <span class="all_review_popup_close" onclick="closeReviewPopup()">&times;</span>
+            <div id="all_review_popup_body">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openReviewPopup() {
+            fetch('/fetch-all-reviews/')
+                .then(response => response.json())
+                .then(data => {
+                    let reviewsHtml = '<h2>All Reviews</h2>';
+                    data.forEach(review => {
+                        reviewsHtml += `
+                                <div style="margin-bottom: 20px; padding: 10px; border-bottom: 1px solid #ddd;">
+                                    <div><strong>${review.user_name}</strong></div>
+                                    <div style="color: blue; font-size: 14px;">${review.date}</div>
+                                    <div>${'&#9733;'.repeat(review.reviews)}${'&#9734;'.repeat(5 - review.reviews)}</div>
+                                    <div>${review.comment_text}</div>
+                                </div>
+                            `;
+                    });
+                    document.getElementById('all_review_popup_body').innerHTML = reviewsHtml;
+                    document.getElementById('all_review_popup').style.display = 'block';
+                })
+                .catch(error => console.error('Error fetching reviews:', error));
+        }
+
+        function closeReviewPopup() {
+            document.getElementById('all_review_popup').style.display = 'none';
+        }
+    </script>
+
+
+    <style>
+        /* Star Styles */
+        .star {
+            color: rgb(249, 155, 13);
+            /* Gold color for filled stars */
+            font-size: 25px;
+            margin-right: 2px;
+        }
+
+        .star-empty {
+            color: #ccc;
+            /* Light gray color for empty stars */
+            font-size: 20px;
+            margin-right: 2px;
+        }
+
+        /* Review Cards */
+        .all_review_container {
+            width: 91%;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .all_review_card {
+            width: 21%;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .all_review_card:hover {
+            transform: translateY(-5px);
+        }
+
+        .all_review_username {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .all_review_stars {
+            margin: 10px 0;
+            font-size: 1.5rem;
+        }
+
+        .all_review_reviews {
+            font-size: 1rem;
+            color: #555;
+        }
+
+        @media (max-width: 768px) {
+            .all_review_card {
+                flex: 1 1 calc(50% - 20px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .all_review_card {
+                flex: 1 1 100%;
+            }
+        }
+
+        /* Popup Styles */
+        .all_review_popup_hidden {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1000;
+        }
+
+        .all_review_popup_content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 75%;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            overflow-y: auto;
+            max-height: 80%;
+        }
+
+        .all_review_popup_close {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .all_review_popup_content {
+                width: 90%;
+            }
+        }
+    </style>
+
+
+
+
+
+
+    <div style="text-align: center; margin-top: 50px;">
+        <button class="button" id="add-review-btn">Add Review</button>
+    </div>
+
+    <!-- Popup Overlay -->
+    <div id="review-popup-overlay"></div>
+
+    <!-- Popup -->
+    <div id="review-popup">
+        <button class="close-button" id="close-popup">&times;</button>
+        <h3>Write a Review</h3>
+        <form id="review-form">
+            <div class="form-group">
+                <label for="username">User Name</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="comment">Comment</label>
+                <textarea id="comment" name="comment" rows="4" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="rating">Rating / 5 </label>
+                <div class="stars">
+                    <input type="radio" id="star5" name="rating" value="5"><label for="star5">&#9733;</label>
+                    <input type="radio" id="star4" name="rating" value="4"><label for="star4">&#9733;</label>
+                    <input type="radio" id="star3" name="rating" value="3"><label for="star3">&#9733;</label>
+                    <input type="radio" id="star2" name="rating" value="2"><label for="star2">&#9733;</label>
+                    <input type="radio" id="star1" name="rating" value="1"><label for="star1">&#9733;</label>
+                </div>
+            </div>
+            <button type="submit" class="button">Submit</button>
+        </form>
+    </div>
+
+    <script>
+        const addReviewBtn = document.getElementById('add-review-btn');
+        const reviewPopup = document.getElementById('review-popup');
+        const overlay = document.getElementById('review-popup-overlay');
+        const closePopup = document.getElementById('close-popup');
+        const reviewForm = document.getElementById('review-form');
+
+        addReviewBtn.addEventListener('click', () => {
+            reviewPopup.style.display = 'block';
+            overlay.style.display = 'block';
+        });
+
+        closePopup.addEventListener('click', () => {
+            reviewPopup.style.display = 'none';
+            overlay.style.display = 'none';
+        });
+
+        overlay.addEventListener('click', () => {
+            reviewPopup.style.display = 'none';
+            overlay.style.display = 'none';
+        });
+
+        reviewForm.addEventListener('submit', async (event) => {
+            event.preventDefault();
+
+            const formData = new FormData(reviewForm);
+            const data = {
+                user_name: formData.get('username'),
+                comment_text: formData.get('comment'),
+                reviews: formData.get('rating'),
+            };
+
+            try {
+                const response = await fetch('/submit_review/', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-CSRFToken': '{{ csrf_token }}'
+                    },
+                    body: JSON.stringify(data)
+                });
+
+                if (response.ok) {
+                    alert('Review submitted successfully!');
+                    reviewPopup.style.display = 'none';
+                    overlay.style.display = 'none';
+                    reviewForm.reset();
+                } else {
+                    alert('Failed to submit review. Please try again.');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('An error occurred. Please try again later.');
+            }
+        });
+    </script>
+
+    <style>
+        /* Popup styling */
+        #review-popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            width: 400px;
+            padding: 20px;
+            z-index: 1000;
+        }
+
+        #review-popup-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 95%;
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        .stars {
+            display: flex;
+            gap: 5px;
+            direction: ltr;
+            /* Ensure the stars are displayed from left to right */
+        }
+
+        .stars input {
+            display: none;
+        }
+
+        .stars label {
+            font-size: 20px;
+            color: #ccc;
+            cursor: pointer;
+        }
+
+        .stars input:checked~label,
+        .stars label:hover,
+        .stars label:hover~label {
+            color: rgb(248, 160, 19);
+            /* Highlight the stars when hovered or selected */
+        }
+
+        .stars input:checked~label,
+        .stars label:hover,
+        .stars label:hover~label {
+            color: rgb(254, 160, 19);
+        }
+
+        .button {
+            background: #237823;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .button:hover {
+            background: #1d621d;
+        }
+
+        .close-button {
+            background: none;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            float: right;
+        }
+    </style>
+
+
+
+
+
+
+
+
+
+
+    <style>
+        .risingsun_careers_top {
+            margin: 0 auto;
+            width: 83%;
+        }
+
+        .risingsun_careers_top_h {
+            font-size: 37px;
+        }
+    </style>
+    <br><br><br>
+
+
+
+
+    <div style="text-align: center;background: #2a2a59;;padding: 50px;margin-top: 100px;">
+        <h1 style="color: white;   font-size: 38px;">Book a Free Site Visit </h1>
+        <p style="font-size: 24px;
+                    line-height: 38px;
+                    margin-top: 40px;
+                    color: #cbc6c6; margin-bottom:39px">Each demo built with Teba will look different. You can
+            customize
+            anything <br>
+            appearance of your website with only a few clicks</p>
+        <a href="projects" style=" background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);;
+                        padding: 16px;
+                        margin-top: 53px;
+                        border-radius: 3px;
+                        font-size: 18px;
+                        color: white;
+                        font-weight:500; text-decoration: none;">Let's Start a Project </a>
+    </div>
+
+    <div style="width: 100%; margin: 0 auto;background-color: rgb(242, 242, 242);">
+        <footer>
+            <div class="footer-section">
+                <h3><a>Main Pages</a></h3>
+                <div style="display: flex; gap: 50px;">
+                    <div>
+                        <p><a href="/">Home </a></p>
+                        <p><a href="about_us">About Us</a></p>
+                        <p><a href="our_guarantee_page">Services</a></p>
+
+
+                    </div>
+                    <div>
+                        <p><a href="blogs">Blogs</a></p>
+                        <p><a href="projects">Projects</a></p>
+                        <p><a href="contact">Contact Us</a></p>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3><a>Sub Pages</a></h3>
+                <div style="display: flex; gap: 50px;">
+                    <div>
+                        <p><a href="Residential_Solar_Solutions">Residential</a></p>
+                        <p><a href="Commercial_Solar_Solutions">Commercial</a></p>
+                        <p><a href="Industrial_service">Industrial </a></p>
+                        <p><a href="learning_center">Learn More</a></p>
+                        <p><a href="faq">FAQ'S</a></p>
+
+
+                    </div>
+                    <div>
+                        <p><a href="on_grid_system">On Grid System</a></p>
+                        <p><a href="our_guarantee_page"> Our Promise</a></p>
+                        <p><a href="why_rising_sun">Why Rising Sun</a></p>
+                        <p><a href="certified_installer_page">Certificates</a></p>
+                        <p><a href="careers"> Careers </a></p>
+
+
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>
+                    <span><a style="text-decoration: none; color: black;" target="_blank" aria-label="+91 702 121 3467"
+                            href="https://wa.me/+917021213467">+91 702 121 3467</a></span>
+                </p>
+                <p>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=risingsunelect@gmail.com" target="_blank">
+                        risingsunelect@gmail.com
+                    </a>
+                </p>
+                <p class="_risingsun_contact_form_paragraph" style='margin-top:15px;'>
+
+                    <span style="font-weight: 600;color: #ff9900;">FOLLOW US ON SOCIAL MEDIA </span><br>
+
+                    <span><a target="_blank" aria-label="+91 702 121 3467" href="https://wa.me/+917021213467"><img
+                                style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/2504/2504957.png"></a></span>
+
+                    <span>
+                        <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+                            <img style="width: 30px; margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png" alt="LinkedIn">
+                        </a>
+                    </span>
+
+                    <span> <a target="_blank" href="https://www.facebook.com/Risingsunelectric"><img
+                                style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/2504/2504903.png"></span></a>
+
+                    <span><a target="_blank" href="https://x.com/sahil312457"><img style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/25/25347.png"></span></a>
+
+                    <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img
+                                style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+
+                    <span><a target="_blank" href="https://pin.it/1Xqzm7SeG"><img style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/2504/2504932.png"></a></span>
+
+                </p>
+            </div>
+        </footer>
+    </div>
+
+
+
+
+
+    <style>
+        /* footer */
+
+        footer {
+            padding: 20px;
+            margin: 0 auto;
+            width: 91%;
+            background-color: rgb(242, 242, 242);
+            color: #000000;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .footer-section {
+            flex: 1 1 20%;
+            margin: 10px;
+            min-width: 150px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            margin: 0;
+            color: #000000;
+            font-size: 20px;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            margin-right: 10px;
+        }
+
+
+
+
+        .footer-section p :hover {
+            color: #0000ff;
+            text-decoration: none;
+
+        }
+
+
+        @media (max-width: 768px) {
+            footer {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-section {
+                flex: 1 1 100%;
+                text-align: center;
+            }
+
+            .logo {
+                justify-content: center;
+            }
+        }
+    </style>
+
+</body>
+</html>

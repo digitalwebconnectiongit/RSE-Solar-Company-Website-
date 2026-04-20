@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="icon" type="image/x-icon" href="{% static 'images/titleLogo.png' %}">
+    <title>CONTACT | RISING SUN ELECTRIC | Solar EPC | Solar System Mumbai | Solar PV</title>
+    <style>
+        body {
+            font-family: system-ui;
+        }
+    </style>
+    <link rel="stylesheet" href="{% static '/css/commercial_solar_solution.css' %}">
+</head>
+<body>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <div
+    style=" position: fixed;right: 10px;  top: 88%; background-color: black; text-align: center;border-radius: 8px;">
+    <span><a target="_blank" aria-label="+91 702 121 3467" href="https://wa.me/+917021213467"><img
+                style="width: 30px;margin: 7px;"
+                src="https://cdn-icons-png.flaticon.com/256/2504/2504957.png"></a></span>
+
+    <span>
+        <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+            <img style="width: 30px; margin: 7px;" src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png"
+                alt="LinkedIn">
+        </a>
+    </span>
+
+    <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img style="width: 30px;margin: 7px;"
+                src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+</div>
+    
+   
+    
+    <!-- Navbar -->
+    <nav class="risingsun-navbar">
+    <div class="risingsun-navbar-logo">
+        <a href="/">
+            <img src="https://static.wixstatic.com/media/a2a66b_c44b8f1b69aa45718fc476023b22d8fc~mv2.png/v1/fill/w_206,h_105,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rising_edited.png"
+                alt="Logo">
+        </a>
+    </div>
+    <button class="risingsun-navbar-toggle" aria-label="Toggle Menu">
+        ☰
+    </button>
+    <ul class="risingsun-menu">
+        <li><a href="/">Home</a></li>
+        <li class="dropdown">
+            <a href="">About Us</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="about_us">ABOUT US</a></li>
+                <li><a href="why_rising_sun">WHY RISING SUN</a></li>
+                <li><a href="review_page">CUSTOMER REVIEWS</a></li>
+                <li><a href="careers">CAREERS</a></li>
+                <li><a href="certified_installer_page">REC CERTIFIED </a></li>
+                <!-- <li><a href="blogs">BLOGS </a></li> -->
+            </ul>
+        </li>
+        <li class="dropdown">
+            <a href="">Services</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="Industrial_service">Industrial Solar Solutions</a></li>
+                    <li><a href="Commercial_Solar_Solutions">Commercial Solar Solutions</a></li>
+                    <li><a href="Residential_Solar_Solutions">Residential Solar Solutions</a></li>
+
+            </ul>
+        </li>
+        <li class="dropdown">
+            <a href="">Solar</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="on_grid_system">ON GRID SYSTEM</a></li>
+                <li><a href="our_guarantee_page">OUR PROMISE</a></li>
+            </ul>
+        </li>
+        <li><a href="blogs">Blogs</a></li>
+        <li class="dropdown">
+            <a href="">Support</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="faq">FAQS</a></li>
+                <li><a href="learning_center">SOLAR INSIGHTS</a></li>
+            </ul>
+        </li>
+        <li><a href="projects">Projects</a></li>
+        <li><a style="background: #242456; color: white; padding: 10px 20px;" href="contact">Contact Us</a></li>
+    </ul>
+    </nav>
+    
+    <!-- JavaScript for Responsive Menu -->
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const menu = document.querySelector('.risingsun-menu');
+        const toggleButton = document.querySelector('.risingsun-navbar-toggle');
+    
+        toggleButton.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    
+        // Close the menu if clicking outside
+        document.addEventListener('click', (event) => {
+            if (!menu.contains(event.target) && !toggleButton.contains(event.target)) {
+                menu.classList.remove('active');
+            }
+        });
+    });
+    </script>
+
+
+
+
+
+    
+
+
+    <!-- Rising Sun Slider -->
+    <div class="risingsun-slider-containermain">
+
+        <div class="risingsun-slider-container">
+            <div class="risingsun-slider">
+                <!-- Slide 1 -->
+                <div class="risingsun-slide">
+                    <div class="risingsun-img-overlay"></div>
+                    {% load static %}
+                    <img src="{% static 'images\solor_1.JPG' %}" type="img">
+
+                    <div class="risingsun-slide-content">
+                        {% comment %} <h2>Contact</h2> {% endcomment %}
+                        <h2> <img
+                            style="width:48px;margin: -6px;margin-right: 16px; font-size: 32px;"
+                            src="https://cdn-icons-png.flaticon.com/256/869/869869.png"><span>Commercial Solar Solutions </span></h2>
+              
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Slider Script -->
+    <script>
+        const risingsunSlider = document.querySelector('.risingsun-slider');
+        const risingsunSlides = document.querySelectorAll('.risingsun-slide');
+        let risingsunCurrentIndex = 0;
+
+        function showNextSlide() {
+            risingsunCurrentIndex = (risingsunCurrentIndex + 1) % risingsunSlides.length;
+            risingsunSlider.style.transform = `translateX(-${risingsunCurrentIndex * 100}%)`;
+        }
+
+        setInterval(showNextSlide, 5000);
+    </script>
+
+
+
+
+
+
+<!-- sever section -->
+<section class="Risingsun_counts_section">
+    <div class="Risingsun_counts_container">
+        <!-- Left Image and Text Section -->
+        <div class="Risingsun_counts_left">
+            <img src="{% static 'images\why_rising_sun2.JPG' %}" alt="Construction Image"
+                class="Risingsun_counts_image">
+        </div>
+
+        <!-- Right Content Section -->
+        <div class="Risingsun_counts_right">
+            
+            <p class="Risingsun_counts_text">
+                Custom Solar Energy Solutions for Your Business
+                Rising Sun Electric provides customised solar energy 
+                solutions that are intended to give businesses more 
+                reliable power, reduced utility costs, and increased energy independence.
+                
+                <br>
+                Rising Sun Electric is here to provide solar-powered solutions for a
+                 range of industries as India's industrial energy demands continue to 
+                 rise. Our cutting-edge rooftop solutions are made to meet the needs of business  clients 
+                by providing them with options that would reduce their current reliance on the electrical grid. 
+            </p>
+            <a href="contact" class="Risingsun_counts_button">Contact Us</a>
+
+        </div>
+    </div>
+    
+</section>
+<div style="width: 87%;margin: 0 auto;">
+    <p class="Risingsun_counts_text">
+        Our goal is to maximise the usage of solar energy, which is especially
+         possible in India. The commercial sector will be able to gradually lower 
+         its carbon footprint thanks to our environmentally friendly solar solutions.
+          Industries can turn existing bare lands and spaces into solar plants to achieve the highest level of self-sufficiency
+         in terms of energy requirements if there are enough sunny days throughout the year.
+    </p>
+</div>
+
+
+
+<div style="width: 87%;margin: 0 auto;    line-height: 40px;">
+    <h2 class="Risingsun_counts_heading">Our Commercial Services Include:   </h2>
+    <ul class="b">
+        <li class="second_service_pints">Custom solar system design for various business setups </li>
+        <li class="second_service_pints">Rooftop and ground-mounted installations.</li>
+        <li class="second_service_pints">Ongoing support for optimal system performance</li>
+       
+      </ul>
+</div>
+
+
+<div style="width: 87%;margin: 0 auto;    line-height: 40px;">
+    <h2 class="Risingsun_counts_heading">Why Choose Us for Commercial Solar?  </h2>
+    <ul class="b">
+        <li class="second_service_pints">Reduce electricity bills and operating costs. </li>
+        <li class="second_service_pints">PEnhance your brand’s commitment to sustainability </li>
+        <li class="second_service_pints">Scalable solutions to match your business growth. </li>
+        <li class="second_service_pints">We have been working on creating solutions that will 
+            meet the demands of commercial and industrial customers, and Rising Sun Electric
+             promises to bring its global exposure and experience to the Indian market </li>
+
+
+        <a href="why_rising_sun" style="font-size: 1.5rem;font-weight: 600;color: #e17408;">Learn More...</a>
+      </ul>
+      
+</div>
+<script src="script.js"></script>
+
+
+<br>
+<div style="text-align: center;background: #2a2a59;;padding: 50px;margin-top: 100px;">
+    <h1 style="color: white;   font-size: 38px;">Book a Free Site Visit </h1>
+    <p style="font-size: 24px;
+                line-height: 38px;
+                margin-top: 40px;
+                color: #cbc6c6; margin-bottom:39px">Each demo built with Teba will look different. You can customize
+        anything <br>
+        appearance of your website with only a few clicks</p>
+    <a href="projects" style=" background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);;
+                    padding: 16px;
+                    margin-top: 53px;
+                    border-radius: 3px;
+                    font-size: 18px;
+                    color: white;
+                    font-weight:500; text-decoration: none;">Let's Start a Project </a>
+</div>
+
+<div style="width: 100%; margin: 0 auto;background-color: rgb(242, 242, 242);">
+    <footer>
+        <div class="footer-section">
+            <h3><a href="">Main Pages</a></h3>
+            <div style="display: flex; gap: 50px;">
+                <div>
+                    <p><a href="/">Home </a></p>
+                    <p><a href="about_us">About Us</a></p>
+                    <p><a href="our_guarantee_page">Services</a></p>
+                    
+
+                </div>
+                <div>
+                    <p><a href="blogs">Blogs</a></p>
+                    <p><a href="projects">Projects</a></p>
+                    <p><a href="contact">Contact Us</a></p>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <h3><a href="">Sub Pages</a></h3>
+            <div style="display: flex; gap: 50px;">
+                <div>
+                    <p><a href="Residential_Solar_Solutions">Residential</a></p>
+                    <p><a href="Commercial_Solar_Solutions">Commercial</a></p>
+                    <p><a href="Industrial_service">Industrial </a></p>
+                    <p><a href="learning_center">Learn More</a></p>
+                    <p><a href="faq">FAQ'S</a></p>
+
+
+                </div>
+                <div>
+                    <p><a href="on_grid_system">On Grid System</a></p>
+                    <p><a href="our_guarantee_page"> Our Promise</a></p>
+                    <p><a href="why_rising_sun">Why Rising Sun</a></p>
+                    <p><a href="certified_installer_page">Certificates</a></p>
+                    <p><a href="careers"> Careers </a></p>
+
+
+                </div>
+            </div>
+        </div>
+
+      
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>
+                <span><a style="text-decoration: none; color: black;" target="_blank" aria-label="+91 702 121 3467"
+                        href="https://wa.me/+917021213467">+91 702 121 3467</a></span>
+            </p>
+            <p>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=risingsunelect@gmail.com" target="_blank">
+                    risingsunelect@gmail.com
+                </a>
+            </p>
+            <p class="_risingsun_contact_form_paragraph" style='margin-top:15px;'>
+
+                <span style="font-weight: 600;color: #ff9900;">FOLLOW US ON SOCIAL MEDIA </span><br>
+
+                <span><a target="_blank" aria-label="+91 702 121 3467" href="https://wa.me/+917021213467"><img
+                            style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2504/2504957.png"></a></span>
+
+                <span>
+                    <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+                        <img style="width: 30px; margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png" alt="LinkedIn">
+                    </a>
+                </span>
+
+                <span> <a target="_blank" href="https://www.facebook.com/Risingsunelectric"><img
+                            style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2504/2504903.png"></span></a>
+
+                <span><a target="_blank" href="https://x.com/sahil312457"><img style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/25/25347.png"></span></a>
+
+                <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img
+                            style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+
+                <span><a target="_blank" href="https://pin.it/1Xqzm7SeG"><img style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2504/2504932.png"></a></span>
+
+            </p>
+        </div>
+    </footer>
+</div>
+
+
+
+
+
+<style>
+    /* footer */
+
+    footer {
+        padding: 20px;
+        margin: 0 auto;
+        width: 91%;
+        background-color: rgb(242, 242, 242);
+        color: #000000;
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .footer-section {
+        flex: 1 1 20%;
+        margin: 10px;
+        min-width: 150px;
+    }
+
+    .footer-section h3 {
+        margin-bottom: 10px;
+        font-size: 22px;
+    }
+
+    .footer-section p,
+    .footer-section a {
+        margin: 0;
+        color: #000000;
+        font-size: 20px;
+        line-height: 1.6;
+        text-decoration: none;
+    }
+
+    .footer-section a:hover {
+        text-decoration: underline;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+    }
+
+    .logo img {
+        margin-right: 10px;
+    }
+
+
+
+
+    .footer-section p :hover {
+        color: #0000ff;
+        text-decoration: none;
+
+    }
+
+
+    @media (max-width: 768px) {
+        footer {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-section {
+            flex: 1 1 100%;
+            text-align: center;
+        }
+
+        .logo {
+            justify-content: center;
+        }
+    }
+</style>
+</body>
+</html>

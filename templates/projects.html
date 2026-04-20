@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="icon" type="image/x-icon" href="{% static 'images/titleLogo.png' %}">
+    <title>CONTACT | RISING SUN ELECTRIC | Solar EPC | Solar System Mumbai | Solar PV</title>
+</head>
+<body>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <div
+    style=" position: fixed;right: 10px;  top: 88%; background-color: black; text-align: center;border-radius: 8px;">
+    <span><a target="_blank" aria-label="+91 702 121 3467" href="https://wa.me/+917021213467"><img
+                style="width: 30px;margin: 7px;"
+                src="https://cdn-icons-png.flaticon.com/256/2504/2504957.png"></a></span>
+
+    <span>
+        <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+            <img style="width: 30px; margin: 7px;" src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png"
+                alt="LinkedIn">
+        </a>
+    </span>
+
+    <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img style="width: 30px;margin: 7px;"
+                src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+</div>
+    
+    <style>
+    /* General Navbar Styling */
+    .risingsun-navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #ffffff;
+        color: #0000ff;
+        padding: 0.8em 1.5em;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 97%;
+        z-index: 1000;
+    }
+    
+    /* Logo Styling */
+    .risingsun-navbar-logo img {
+        width: 170px;
+        height: auto;
+        transition: all 0.3s ease-in-out;
+    }
+    
+    /* Menu Button for Mobile */
+    .risingsun-navbar-toggle {
+        display: none;
+        font-size: 1.8em;
+        color: #0000ff;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+        transition: color 0.3s;
+    }
+    
+    .risingsun-navbar-toggle:hover {
+        color: #238524;
+    }
+    
+    /* Main Menu Styling */
+    .risingsun-menu {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+    }
+    
+    .risingsun-menu li a {
+        color: #242456;
+        font-size: 1.1em;
+        font-weight: bold;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: color 0.3s;
+        font-family: Arial, sans-serif;
+    }
+    
+    .risingsun-menu li a:hover {
+        color: #000000;
+    }
+    
+    /* Dropdown Menu */
+    .risingsun-dropdown {
+        border-top: 3px solid #e17408;
+        display: none;
+        width: 255px;
+        font-size: 19px;
+        position: absolute;
+        left: 0;
+        top: 100%;
+        background-color: #ffffff;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        list-style: none;
+        padding: 0.5em 0;
+        margin: 0;
+        z-index: 100;
+    }
+    
+    .risingsun-dropdown li {
+        margin: 0;
+    }
+    
+    .risingsun-dropdown li a {
+        display: block;
+        padding: 0.5em 1em;
+        color: #0000ff;
+        text-decoration: none;
+        font-size: 0.9em;
+        font-family: inherit;
+        transition: background-color 0.3s;
+    }
+    
+    .risingsun-dropdown li a:hover {
+        background-color: #f0f0f0;
+    }
+    
+    /* Show Dropdown on Hover */
+    .risingsun-menu .dropdown:hover .risingsun-dropdown {
+        display: block;
+    }
+    
+    /* Position Dropdown for Parent Menu Items */
+    .risingsun-menu .dropdown {
+        position: relative;
+    }
+    
+    /* Mobile and Tablet Responsive Styles */
+    @media (max-width: 1024px) {
+        .risingsun-navbar {
+            padding: 0.6em 1em;
+        }
+    
+        .risingsun-navbar-logo img {
+            width: 140px;
+        }
+    
+        .risingsun-navbar-toggle {
+            display: block;
+        }
+    
+        .risingsun-menu {
+            display: none;
+            flex-direction: column;
+            position: absolute;
+            top: 79%;
+            left: 0;
+            background-color: #ffffff;
+            width: 100%;
+            padding: 1em;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            z-index: 100;
+        }
+    
+        .risingsun-menu.active {
+            display: flex;
+        }
+    
+        .risingsun-menu li {
+            margin-bottom: 0.8em;
+        }
+    
+        .risingsun-dropdown {
+            position: static;
+            box-shadow: none;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .risingsun-navbar-logo img {
+            width: 120px;
+        }
+    
+        .risingsun-navbar-toggle {
+            font-size: 1.5em;
+        }
+    
+        .risingsun-menu li a {
+            font-size: 0.9em;
+        }
+    }
+    
+    @media (max-width: 480px) {
+        .risingsun-navbar-logo img {
+            width: 100px;
+        }
+    
+        .risingsun-navbar-toggle {
+            font-size: 1.2em;
+        }
+    
+        .risingsun-menu li a {
+            font-size: 1em;
+        }
+    }
+    </style>
+    
+    
+    <!-- Navbar -->
+    <nav class="risingsun-navbar">
+    <div class="risingsun-navbar-logo">
+        <a href="/">
+            <img src="https://static.wixstatic.com/media/a2a66b_c44b8f1b69aa45718fc476023b22d8fc~mv2.png/v1/fill/w_206,h_105,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rising_edited.png"
+                alt="Logo">
+        </a>
+    </div>
+    <button class="risingsun-navbar-toggle" aria-label="Toggle Menu">
+        ☰
+    </button>
+    <ul class="risingsun-menu">
+        <li><a href="/">Home</a></li>
+        <li class="dropdown">
+            <a href="">About Us</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="about_us">ABOUT US</a></li>
+                <li><a href="why_rising_sun">WHY RISING SUN</a></li>
+                <li><a href="review_page">CUSTOMER REVIEWS</a></li>
+                <li><a href="careers">CAREERS</a></li>
+                <li><a href="certified_installer_page">REC CERTIFIED </a></li>
+                <!-- <li><a href="blogs">BLOGS </a></li> -->
+            </ul>
+        </li>
+        <li class="dropdown">
+            <a href="">Services</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="Industrial_service">Industrial Solar Solutions</a></li>
+                    <li><a href="Commercial_Solar_Solutions">Commercial Solar Solutions</a></li>
+                    <li><a href="Residential_Solar_Solutions">Residential Solar Solutions</a></li>
+
+            </ul>
+        </li>
+        <li class="dropdown">
+            <a href="">Solar</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="on_grid_system">ON GRID SYSTEM</a></li>
+                <li><a href="our_guarantee_page">OUR PROMISE</a></li>
+            </ul>
+        </li>
+        <li><a href="blogs">Blogs</a></li>
+        <li class="dropdown">
+            <a href="">Support</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="faq">FAQS</a></li>
+                <li><a href="learning_center">SOLAR INSIGHTS</a></li>
+            </ul>
+        </li>
+        <li><a href="projects">Projects</a></li>
+        <li><a style="background: #242456; color: white; padding: 10px 20px;" href="contact">Contact Us</a></li>
+    </ul>
+    </nav>
+    
+    <!-- JavaScript for Responsive Menu -->
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const menu = document.querySelector('.risingsun-menu');
+        const toggleButton = document.querySelector('.risingsun-navbar-toggle');
+    
+        toggleButton.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    
+        // Close the menu if clicking outside
+        document.addEventListener('click', (event) => {
+            if (!menu.contains(event.target) && !toggleButton.contains(event.target)) {
+                menu.classList.remove('active');
+            }
+        });
+    });
+    </script>
+
+
+
+
+
+
+
+
+    <!-- Rising Sun Slider -->
+    <div class="risingsun-slider-containermain">
+
+        <div class="risingsun-slider-container">
+            <div class="risingsun-slider">
+                <!-- Slide 1 -->
+                <div class="risingsun-slide">
+                    <div class="risingsun-img-overlay"></div>
+                    {% load static %}
+                    <img src="{% static 'images\card_4.JPG' %}" type="img">
+
+                    <div class="risingsun-slide-content">
+                        {% comment %} <h2>Contact</h2> {% endcomment %}
+                        <h2> <img
+                            style="width:48px;margin: -6px;margin-right: 16px; font-size: 32px;"
+                            src="https://cdn-icons-png.flaticon.com/256/869/869869.png"><span>Our Projects </span></h2>
+                  {% comment %} <p> We would love to hear from you! </p> {% endcomment %}
+                        <!-- <p><span style="margin: 15px;"><img style="width: 32px;margin: -6px;margin-right: 16px; font-size: 32px;" src="https://cdn-icons-png.flaticon.com/256/869/869869.png"> <span>Residential</span> </span> <span style="margin: 15px;"><img style="width: 32px;margin: -6px;margin-right: 16px; font-size: 32px;" src="https://cdn-icons-png.flaticon.com/256/869/869869.png">Commercial</span>
+                    <span style="margin: 15px;"><img style="width: 32px;margin: -6px;margin-right: 16px; font-size: 32px;" src="https://cdn-icons-png.flaticon.com/256/869/869869.png">Industrial</span></p> -->
+                        <!-- <p>  <img style="width: 32px;margin: -6px;margin-right: 16px; font-size: 32px;" src="https://cdn-icons-png.flaticon.com/256/869/869869.png"> <span>Residential</span> </p>
+                    <p>  <img style="width: 32px;margin: -6px;margin-right: 16px; font-size: 32px;" src="https://cdn-icons-png.flaticon.com/256/869/869869.png">Commercial </p>
+                    <p>  <img style="width: 32px;margin: -6px;margin-right: 16px; font-size: 32px;" src="https://cdn-icons-png.flaticon.com/256/869/869869.png">Industrial</p> -->
+                        {% comment %} <button class="risingsun-btn risingsun-btn-learnmore">MORE</button>
+                        <button class="risingsun-btn risingsun-btn-inquire">INQUIRE</button> {% endcomment %}
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Slider Script -->
+    <script>
+        const risingsunSlider = document.querySelector('.risingsun-slider');
+        const risingsunSlides = document.querySelectorAll('.risingsun-slide');
+        let risingsunCurrentIndex = 0;
+
+        function showNextSlide() {
+            risingsunCurrentIndex = (risingsunCurrentIndex + 1) % risingsunSlides.length;
+            risingsunSlider.style.transform = `translateX(-${risingsunCurrentIndex * 100}%)`;
+        }
+
+        setInterval(showNextSlide, 5000);
+    </script>
+
+
+
+
+
+    <!-- thirt section CSS -->
+    <style>
+        /* Container */
+        .risingsun-slider-containermain {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f0f0;
+            overflow: hidden;
+        }
+
+        .risingsun-slider-container {
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Slider */
+        .risingsun-slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .risingsun-slide {
+            flex: 0 0 100%;
+            width: 100%;
+            position: relative;
+        }
+
+        /* img */
+        .risingsun-slide img {
+            width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: cover;
+        }
+
+        /* Overlay */
+        .risingsun-img-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+
+        /* Slide Content */
+        .risingsun-slide-content {
+            position: absolute;
+            bottom: 15%;
+            left: 5%;
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+            z-index: 2;
+        }
+
+        .risingsun-slide-content h2 {
+            margin: 0;
+            font-size: 3vw;
+        }
+
+        .risingsun-slide-content p {
+            margin: 5px 0;
+            line-height: 1.5;
+            font-size: 1.5vw;
+        }
+
+        .risingsun-btn {
+            padding: 10px;
+            font-size: 1.2vw;
+            width: 220px;
+            margin: 10px 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .risingsun-btn-inquire {
+            background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+            color: #fff;
+        }
+
+        .risingsun-btn-learnmore {
+            background: #fff;
+            color: #000;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 1024px) {
+            .risingsun-slide-content {
+                bottom: 12%;
+            }
+
+            .risingsun-slide-content h2 {
+                font-size: 4vw;
+            }
+
+            .risingsun-slide-content p {
+                font-size: 2vw;
+            }
+
+            .risingsun-btn {
+                font-size: 1.8vw;
+                width: 140px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .risingsun-slide img {
+                max-height: 400px;
+            }
+
+            .risingsun-slide-content {
+                bottom: 10%;
+            }
+
+            .risingsun-slide-content h2 {
+                font-size: 5vw;
+            }
+
+            .risingsun-slide-content p {
+                font-size: 2.5vw;
+            }
+
+            .risingsun-btn {
+                font-size: 2.5vw;
+                width: 130px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .risingsun-slide img {
+                max-height: 300px;
+            }
+
+            .risingsun-slide {
+                flex: 0 0 100%;
+                width: 100%;
+                position: relative;
+                margin-top: 75px;
+            }
+
+            .risingsun-slide-content {
+                bottom: 5%;
+            }
+
+            .risingsun-slide-content h2 {
+                font-size: 6vw;
+            }
+
+            .risingsun-slide-content p {
+                font-size: 2vw;
+            }
+
+            .risingsun-btn {
+                font-size: 3.5vw;
+                width: 120px;
+            }
+        }
+    </style>
+
+
+
+
+
+
+
+    <style>
+        /* Main Container */
+        ._risingsun_contact_form_box {
+            width: 83%;
+            margin: 50px auto;
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: flex-start;
+            gap: 30px;
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Left Section (Text Content) */
+        ._risingsun_contact_form_content {
+            flex: 1 1 50%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        ._risingsun_contact_form_heading {
+            font-size: 36px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        ._risingsun_contact_form_paragraph {
+            color: #555;
+            font-size: 25px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        ._risingsun_contact_form_get_btn {
+            padding: 12px 65px;
+            border: 2px solid #F1A722;
+            font-weight: 600;
+            font-size: 19px;
+            border-radius: 8px;
+            background: #fff;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        ._risingsun_contact_form_get_btn:hover {
+            background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+            color: #fff;
+            border-color: #000;
+        }
+
+        /* Right Section (Form) */
+        ._risingsun_contact_form_form_section {
+            flex: 1 1 30%;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+            border-radius: 8px;
+            background: #f9f9f9;
+            box-sizing: border-box;
+        }
+
+        ._risingsun_contact_form_label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 20px;
+            color: #191919;
+        }
+
+        ._risingsun_contact_form_input,
+        ._risingsun_contact_form_textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        ._risingsun_contact_form_textarea {
+            resize: none;
+            height: 100px;
+        }
+
+        ._risingsun_contact_form_button {
+            background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+            color: white;
+            padding: 13px 21px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 20px;
+            width: 500px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        ._risingsun_contact_form_button:hover {
+            background: linear-gradient(180deg, #d49e08 0%, #ea532d 100%);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            ._risingsun_contact_form_box {
+                flex-wrap: wrap;
+            }
+
+            ._risingsun_contact_form_content,
+            ._risingsun_contact_form_form_section {
+                flex: 1 1 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            ._risingsun_contact_form_box {
+                width: 95%;
+            }
+
+            ._risingsun_contact_form_heading {
+                font-size: 24px;
+            }
+
+            ._risingsun_contact_form_input,
+            ._risingsun_contact_form_textarea {
+                font-size: 14px;
+                padding: 8px;
+            }
+
+            ._risingsun_contact_form_button {
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            ._risingsun_contact_form_box {
+                width: 100%;
+                padding: 10px;
+            }
+
+            ._risingsun_contact_form_heading {
+                font-size: 20px;
+            }
+
+            ._risingsun_contact_form_input,
+            ._risingsun_contact_form_textarea {
+                font-size: 12px;
+            }
+
+            ._risingsun_contact_form_button {
+                font-size: 14px;
+                padding: 8px;
+            }
+        }
+    </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+      
+
+        .project_section_container {
+            width: 90%;
+            margin-bottom: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .project_section {
+            flex: 1 1 calc(42% - 15px); /* Ensures 2 sections per row with space between */
+            text-align: center;
+            position: relative;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .project_section h3 {
+            font-size: 2.1rem;
+            color: #0073e6;
+            margin-bottom: 10px;
+        }
+
+        .project_section a {
+            color: #ff9900;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .project_section img {
+            width: 49%;
+            height: 401px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .project_section_arrow {
+            position: absolute;
+            padding-bottom: 8px;
+            top: 60%;
+            transform: translateY(-50%);
+            font-size: 3rem;
+            color: #e6a900;
+            cursor: pointer;
+            user-select: none;
+            background: #fff;
+            border: 2px solid #d38510;
+            border-radius: 50%;
+            width: 47px;
+            height: 40px;
+            display: flex
+        ;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .project_section_arrow.left {
+            left: 7px;
+        }
+
+        .project_section_arrow.right {
+            right: 7px;
+        }
+
+        @media (max-width: 768px) {
+            .project_section_container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .project_section {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+
+            .project_section img {
+                width: 90%;
+                margin-bottom: 10px;
+            }
+
+            .project_section_arrow.left {
+                left: 10px;
+            }
+
+            .project_section_arrow.right {
+                right: 10px;
+            }
+        }
+    </style>
+
+    <div  style="text-align: center;">
+        <!-- <h1 style="font-size: 37px;"> Our Projects </h1>  -->
+    </div>
+
+    <div class="project_section_container" style='margin-bottom: 120px;'>
+        <!-- Section 1 -->
+        <!-- <div class="project_section">
+              <h3><span> <a href="project_detail" style="font-size: 37px; color: #3e3ed0;">Bhoomi Samarth</span> </a></h3>
+            <div class="project_section_arrow left" onclick="changeImage('left', 0, 0)">&#8249;</div>
+            {% load static %}
+                <img src="{% static 'Bhoomi_Samarth\DJI_0445.JPG' %}" type="img" alt="Image 1" class="project_section_image">
+                <img src="{% static 'images\card_1.JPG' %}" type="img" alt="Image 1" class="project_section_image">
+            <div class="project_section_arrow right" onclick="changeImage('right', 0, 1)">&#8250;</div>
+        </div> -->
+
+        <!-- Section 2 -->
+        <!-- <div class="project_section">
+            <h3> <a href="project_detail" style="font-size: 37px; color: #3e3ed0;"><span>Panvel-REC</span> </a></h3>
+            <div class="project_section_arrow left" onclick="changeImage('left', 1, 0)">&#8249;</div>
+            <img src="{% static 'images\card_3.JPG' %}" type="img" alt="Image 1" class="project_section_image">
+                <img src="{% static 'images\card_4.JPG' %}" type="img" alt="Image 1" class="project_section_image">
+            <div class="project_section_arrow right" onclick="changeImage('right', 1, 1)">&#8250;</div>
+        </div> -->
+
+        <!-- Section 3 -->
+        <!-- <div class="project_section">
+            <h3><span>Gokul</span> </h3>
+            <div class="project_section_arrow left" onclick="changeImage('left', 2, 0)">&#8249;</div>
+            <img src="{% static 'images\card_7.JPG' %}" type="img" alt="Image 1" class="project_section_image">
+                <img src="{% static 'images\card_6.JPG' %}" type="img" alt="Image 1" class="project_section_image">
+            <div class="project_section_arrow right" onclick="changeImage('right', 2, 1)">&#8250;</div>
+        </div> -->
+
+        <!-- Section 4 -->
+        <!-- <div class="project_section">
+            <h3><span>Panvel-REC</span> </h3>
+            <div class="project_section_arrow left" onclick="changeImage('left', 3, 0)">&#8249;</div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrC1cx6WcIsQoVGkNapOOAXvKezfl3S0eQcg&s" alt="Image 7" class="project_section_image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Y_XXTjRR_jyhZCDAepn1IDGNYQrXwEoULdrNTZYkUXwmbv1MCPhVH6Brz8Mtrx5kJ6g&usqp=CAU" alt="Image 8" class="project_section_image">
+            <div class="project_section_arrow right" onclick="changeImage('right', 3, 1)">&#8250;</div>
+        </div> -->
+
+        <!-- Section 5 -->
+        <!-- <div class="project_section">
+            <h3>Project C</h3>
+            <div class="project_section_arrow left" onclick="changeImage('left', 4, 0)">&#8249;</div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKuAfwR1sFuMABHZb-hpHGFuEXNC7t3ntBYNgFjErw5gGEiGVoPjtqcJ9h3NQ1u5dK9D8&s" alt="Image 9" class="project_section_image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjK15rFVzqHlRkjP3P4wPBoRhnlLBcQzH6nVM&s" alt="Image 10" class="project_section_image">
+            <div class="project_section_arrow right" onclick="changeImage('right', 4, 1)">&#8250;</div>
+        </div> -->
+
+        <!-- Section 6 -->
+        <!-- <div class="project_section">
+            <h3>Project D</h3>
+            <div class="project_section_arrow left" onclick="changeImage('left', 5, 0)">&#8249;</div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUjQQpLV2P0l9B-0D8R3BQC54FzmVxVsYq0toQFS7eZijhxJ1wdcB-7MYhfu-UZyXh3XM&s" alt="Image 11" class="project_section_image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn-xSY1Rpo4y43C4XfgfoED2vWzgdFyz6Sk8fTgGVJH0Bz6q0DhZKk_qApndmd0NeXvVw&s" alt="Image 12" class="project_section_image">
+            <div class="project_section_arrow right" onclick="changeImage('right', 5, 1)">&#8250;</div>
+        </div> -->
+
+    </div>
+    <script>
+        // Array of image URLs for each section (for 12 sections)
+        const images = [
+        [
+        "/static/Bhoomi_Samarth/DJI_0446.JPG",
+        "/static/Bhoomi_Samarth/DJI_0447.JPG",
+         "/static/Bhoomi_Samarth/DJI_0448.JPG",
+        "/static/Bhoomi_Samarth/DJI_0449.JPG"
+    ],
+   
+
+
+            ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvj5j8l7pC8CmoNGDXELbKMRFQb_-2oa3XzA&s", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW9XUIHkY9XA67IiLLn8OMhQLl_xDxgwqVJw&s"],
+            ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4cmkZJ_iqkEfrg3zVgDVEq91DRPYtL5xd7w&s", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMjXkZu5aP0DiB9-yj7we9uQ2QpKhxP11rxA&s"],
+            ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKNhpdA1iQREwJEOOVt12Awp3YrN4-XDZZrk8Q8Hfu_aUhs43JbxwGxscCfsCOzx6c_Jw&s", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_HddBaBnsCOwz5nHD2huOf3zLgRpF9kvkFqM5Nx1s_FpP2f4gJfZZ9yqA0iXjLCdXm8E&s"],
+            ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKuAfwR1sFuMABHZb-hpHGFuEXNC7t3ntBYNgFjErw5gGEiGVoPjtqcJ9h3NQ1u5dK9D8&s", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjK15rFVzqHlRkjP3P4wPBoRhnlLBcQzH6nVM&s"],
+            ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUjQQpLV2P0l9B-0D8R3BQC54FzmVxVsYq0toQFS7eZijhxJ1wdcB-7MYhfu-UZyXh3XM&s", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn-xSY1Rpo4y43C4XfgfoED2vWzgdFyz6Sk8fTgGVJH0Bz6q0DhZKk_qApndmd0NeXvVw&s"]
+        ];
+    
+        function changeImage(direction, sectionIndex, imageIndex) {
+            let section = document.querySelectorAll('.project_section')[sectionIndex];
+            let imagesInSection = section.querySelectorAll('img');
+            let currentImage = imagesInSection[imageIndex];
+    
+            // Check if direction is 'right' or 'left' and update the image index accordingly
+            let newIndex = direction === 'right' 
+                ? (imageIndex + 1) % 2 // If moving to the right, loop back to the first image after the second
+                : (imageIndex - 1 + 2) % 2; // If moving to the left, loop back to the last image if it's the first
+    
+            // Set the new image source
+            currentImage.src = images[sectionIndex][newIndex];
+        }
+    </script>
+    
+
+
+
+<iframe 
+    src="https://www.google.com/maps/d/embed?mid=1HZYM_o3HJU_MY4LVsZmtaYbBCG068e8&hl=en" 
+    width="100%" 
+    height="800" 
+    style="border:0;" 
+    frameborder="0" 
+    allowfullscreen>
+</iframe>
+
+
+
+
+
+<br><br>
+<div style="text-align: center;background: #2a2a59;;padding: 50px;margin-top: 100px;">
+    <h1 style="color: white;   font-size: 38px;">Book a Free Site Visit </h1>
+    <p style="font-size: 24px;
+                line-height: 38px;
+                margin-top: 40px;
+                color: #cbc6c6; margin-bottom:39px">Each demo built with Teba will look different. You can customize
+        anything <br>
+        appearance of your website with only a few clicks</p>
+    <a href="projects" style=" background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);;
+                    padding: 16px;
+                    margin-top: 53px;
+                    border-radius: 3px;
+                    font-size: 18px;
+                    color: white;
+                    font-weight:500; text-decoration: none;">Let's Start a Project </a>
+</div>
+
+<div style="width: 100%; margin: 0 auto;background-color: rgb(242, 242, 242);">
+    <footer>
+        <div class="footer-section">
+            <h3><a href="">Main Pages</a></h3>
+            <div style="display: flex; gap: 50px;">
+                <div>
+                    <p><a href="/">Home </a></p>
+                    <p><a href="about_us">About Us</a></p>
+                    <p><a href="our_guarantee_page">Services</a></p>
+                    
+
+                </div>
+                <div>
+                    <p><a href="blogs">Blogs</a></p>
+                    <p><a href="projects">Projects</a></p>
+                    <p><a href="contact">Contact Us</a></p>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <h3><a href="">Sub Pages</a></h3>
+            <div style="display: flex; gap: 50px;">
+                <div>
+                    <p><a href="Residential_Solar_Solutions">Residential</a></p>
+                    <p><a href="Commercial_Solar_Solutions">Commercial</a></p>
+                    <p><a href="Industrial_service">Industrial </a></p>
+                    <p><a href="learning_center">Learn More</a></p>
+                    <p><a href="faq">FAQ'S</a></p>
+
+
+                </div>
+                <div>
+                    <p><a href="on_grid_system">On Grid System</a></p>
+                    <p><a href="our_guarantee_page"> Our Promise</a></p>
+                    <p><a href="why_rising_sun">Why Rising Sun</a></p>
+                    <p><a href="certified_installer_page">Certificates</a></p>
+                    <p><a href="careers"> Careers </a></p>
+
+
+                </div>
+            </div>
+        </div>
+
+      
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>
+                <span><a style="text-decoration: none; color: black;" target="_blank" aria-label="+91 702 121 3467"
+                        href="https://wa.me/+917021213467">+91 702 121 3467</a></span>
+            </p>
+            <p>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=risingsunelect@gmail.com" target="_blank">
+                    risingsunelect@gmail.com
+                </a>
+            </p>
+            <p class="_risingsun_contact_form_paragraph" style='margin-top:15px;'>
+
+                <span style="font-weight: 600;color: #ff9900;">FOLLOW US ON SOCIAL MEDIA </span><br>
+
+                <span><a target="_blank" aria-label="+91 702 121 3467" href="https://wa.me/+917021213467"><img
+                            style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2504/2504957.png"></a></span>
+
+                <span>
+                    <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+                        <img style="width: 30px; margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png" alt="LinkedIn">
+                    </a>
+                </span>
+
+                <span> <a target="_blank" href="https://www.facebook.com/Risingsunelectric"><img
+                            style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2504/2504903.png"></span></a>
+
+                <span><a target="_blank" href="https://x.com/sahil312457"><img style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/25/25347.png"></span></a>
+
+                <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img
+                            style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+
+                <span><a target="_blank" href="https://pin.it/1Xqzm7SeG"><img style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2504/2504932.png"></a></span>
+
+            </p>
+        </div>
+    </footer>
+</div>
+
+
+
+
+
+<style>
+    /* footer */
+
+    footer {
+        padding: 20px;
+        margin: 0 auto;
+        width: 91%;
+        background-color: rgb(242, 242, 242);
+        color: #000000;
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .footer-section {
+        flex: 1 1 20%;
+        margin: 10px;
+        min-width: 150px;
+    }
+
+    .footer-section h3 {
+        margin-bottom: 10px;
+        font-size: 22px;
+    }
+
+    .footer-section p,
+    .footer-section a {
+        margin: 0;
+        color: #000000;
+        font-size: 20px;
+        line-height: 1.6;
+        text-decoration: none;
+    }
+
+    .footer-section a:hover {
+        text-decoration: underline;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+    }
+
+    .logo img {
+        margin-right: 10px;
+    }
+
+
+
+
+    .footer-section p :hover {
+        color: #0000ff;
+        text-decoration: none;
+
+    }
+
+
+    @media (max-width: 768px) {
+        footer {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-section {
+            flex: 1 1 100%;
+            text-align: center;
+        }
+
+        .logo {
+            justify-content: center;
+        }
+    }
+</style>
+</body>
+</html>

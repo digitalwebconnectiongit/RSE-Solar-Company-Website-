@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="icon" type="image/x-icon" href="{% static 'images/titleLogo.png' %}">
+    <title>CAREER | RISING SUN ELECTRIC | Solar EPC | Solar System Mumbai | Solar PV</title>
+    <style>
+        body {
+            font-family: system-ui;
+        }
+    </style>
+    <link rel="stylesheet" href="{% static '/css/blogs.css' %}">
+</head>
+<body>
+    <div
+    style=" position: fixed;right: 10px;  top: 88%; background-color: black; text-align: center;border-radius: 8px;">
+    <span><a target="_blank" aria-label="+91 702 121 3467" href="https://wa.me/+917021213467"><img
+                style="width: 30px;margin: 7px;"
+                src="https://cdn-icons-png.flaticon.com/256/2504/2504957.png"></a></span>
+
+    <span>
+        <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+            <img style="width: 30px; margin: 7px;" src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png"
+                alt="LinkedIn">
+        </a>
+    </span>
+
+    <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img style="width: 30px;margin: 7px;"
+                src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+</div>
+
+
+<!-- Navbar -->
+<nav class="risingsun-navbar">
+    <div class="risingsun-navbar-logo">
+        <a href="/">
+            <img src="https://static.wixstatic.com/media/a2a66b_c44b8f1b69aa45718fc476023b22d8fc~mv2.png/v1/fill/w_206,h_105,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rising_edited.png"
+                alt="Logo">
+        </a>
+    </div>
+    <button class="risingsun-navbar-toggle" aria-label="Toggle Menu">
+        ☰
+    </button>
+    <ul class="risingsun-menu">
+        <li><a href="/">Home</a></li>
+        <li class="dropdown">
+            <a href="">About Us</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="/about_us">ABOUT US</a></li>
+                <li><a href="/why_rising_sun">WHY RISING SUN</a></li>
+                <li><a href="/review_page">CUSTOMER REVIEWS</a></li>
+                <li><a href="/teacareersm">CAREERS</a></li>
+                <li><a href="/certified_installer_page">REC CERTIFIED </a></li>
+                <!-- <li><a href="blogs">BLOGS </a></li> -->
+            </ul>
+        </li>
+        <li class="dropdown">
+            <a href="">Services</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="/Industrial_service">Industrial Solar Solutions</a></li>
+                <li><a href="/Commercial_Solar_Solutions">Commercial Solar Solutions</a></li>
+                <li><a href="/Residential_Solar_Solutions">Residential Solar Solutions</a></li>
+
+            </ul>
+        </li>
+        <li class="dropdown">
+            <a href="/">Solar</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="/on_grid_system">ON GRID SYSTEM</a></li>
+                <li><a href="/our_guarantee_page">OUR PROMISE</a></li>
+            </ul>
+        </li>
+        <li><a href="/blogs">Blogs</a></li>
+        <li class="dropdown">
+            <a href="/">Support</a>
+            <ul class="risingsun-dropdown">
+                <li><a href="/faq">FAQS</a></li>
+                <li><a href="/learning_center">SOLAR INSIGHTS</a></li>
+            </ul>
+        </li>
+        <li><a href="/projects">Projects</a></li>
+        <li><a style="background: #242456; color: white; padding: 10px 20px;" href="/contact">Contact Us</a></li>
+    </ul>
+</nav>
+
+<!-- JavaScript for Responsive Menu -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const menu = document.querySelector('.risingsun-menu');
+        const toggleButton = document.querySelector('.risingsun-navbar-toggle');
+
+        toggleButton.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+
+        // Close the menu if clicking outside
+        document.addEventListener('click', (event) => {
+            if (!menu.contains(event.target) && !toggleButton.contains(event.target)) {
+                menu.classList.remove('active');
+            }
+        });
+    });
+</script>
+
+
+
+    {% load static %}
+    {% comment %} second section {% endcomment %}
+    <!-- Rising Sun Slider -->
+    <div class="risingsun-slider-containermain">
+
+        <div class="risingsun-slider-container">
+            <div class="risingsun-slider">
+                <!-- Slide 1 -->
+                <div class="risingsun-slide">
+                    <div class="risingsun-img-overlay"></div>
+
+                    {% load static %}
+                    <img src="{% static 'images\card_5.JPG' %}" type="img">
+
+                    <div class="risingsun-slide-content">
+                        {% comment %} <h2>Blogs </h2> {% endcomment %}
+                        <h2> <img style="width:48px;margin: -6px;margin-right: 16px; font-size: 32px;"
+                                src="https://cdn-icons-png.flaticon.com/256/869/869869.png"><span>Blogs</span></h2>
+                        <!-- <p>
+                            Your Solar Partner in Innovation
+                        </p>
+                        <p>
+                            From design to installation, we deliver end-to-end solar systems that maximize energy efficiency and savings.
+                        </p>
+                        -->
+                        {% comment %} <button class="risingsun-btn risingsun-btn-learnmore">MORE</button>
+                        <button class="risingsun-btn risingsun-btn-inquire">INQUIRE</button> {% endcomment %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slider Script -->
+    <script>
+        const risingsunSlider = document.querySelector('.risingsun-slider');
+        const risingsunSlides = document.querySelectorAll('.risingsun-slide');
+        let risingsunCurrentIndex = 0;
+
+        function showNextSlide() {
+            risingsunCurrentIndex = (risingsunCurrentIndex + 1) % risingsunSlides.length;
+            risingsunSlider.style.transform = `translateX(-${risingsunCurrentIndex * 100}%)`;
+        }
+
+        setInterval(showNextSlide, 5000);
+    </script>
+
+
+    <!-- thirt section CSS -->
+    <style>
+        /* Container */
+        .risingsun-slider-containermain {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f0f0;
+            overflow: hidden;
+            margin-bottom: 58px;
+        }
+
+        .risingsun-slider-container {
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Slider */
+        .risingsun-slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .risingsun-slide {
+            flex: 0 0 100%;
+            width: 100%;
+            position: relative;
+        }
+
+        /* img */
+        .risingsun-slide img {
+            width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: cover;
+        }
+
+        /* Overlay */
+        .risingsun-img-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+
+        /* Slide Content */
+        .risingsun-slide-content {
+            position: absolute;
+            bottom: 15%;
+            left: 5%;
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+            z-index: 2;
+        }
+
+        .risingsun-slide-content h2 {
+            margin: 0;
+            font-size: 3vw;
+        }
+
+        .risingsun-slide-content p {
+            margin: 5px 0;
+            line-height: 1.5;
+            font-size: 1.5vw;
+        }
+
+        .risingsun-btn {
+            padding: 10px;
+            font-size: 1.2vw;
+            width: 220px;
+            margin: 10px 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .risingsun-btn-inquire {
+            background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+            color: #fff;
+        }
+
+        .risingsun-btn-learnmore {
+            background: #fff;
+            color: #000;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 1024px) {
+            .risingsun-slide-content {
+                bottom: 12%;
+            }
+
+            .risingsun-slide-content h2 {
+                font-size: 4vw;
+            }
+
+            .risingsun-slide-content p {
+                font-size: 2vw;
+            }
+
+            .risingsun-btn {
+                font-size: 1.8vw;
+                width: 140px;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .risingsun-slide img {
+                max-height: 400px;
+            }
+
+            .risingsun-slide-content {
+                bottom: 10%;
+            }
+
+            .risingsun-slide-content h2 {
+                font-size: 5vw;
+            }
+
+            .risingsun-slide-content p {
+                font-size: 2.5vw;
+            }
+
+            .risingsun-btn {
+                font-size: 2.5vw;
+                width: 130px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .risingsun-slide img {
+                max-height: 300px;
+            }
+
+            .risingsun-slide {
+                flex: 0 0 100%;
+                width: 100%;
+                position: relative;
+                margin-top: 75px;
+            }
+
+            .risingsun-slide-content {
+                bottom: 5%;
+            }
+
+            .risingsun-slide-content h2 {
+                font-size: 6vw;
+            }
+
+            .risingsun-slide-content p {
+                font-size: 2vw;
+            }
+
+            .risingsun-btn {
+                font-size: 3.5vw;
+                width: 120px;
+            }
+        }
+    </style>
+
+
+    <style>
+        .blog_searchbar_container {
+            width: 42%;
+            margin: 0 auto;
+
+            background-color: rgb(255, 255, 255);
+            display: flex;
+            justify-content: flex-end;
+
+        }
+
+        .blog_searchbar_item {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(255, 255, 255);
+            display: inline-block;
+            margin: 2px;
+        }
+
+        .blog_search_btn {
+            font-size: 25px;
+            border: 1 solid;
+            border-radius: 7px;
+            padding: 8px;
+            width: 50px;
+            color: white;
+            background-color: #3853A4;
+            border: 1px solid;
+            font-weight: 500;
+        }
+    </style>
+
+
+    <div class="blog-search">
+        <h1>Blogs</h1>
+        <!-- <input type="text" id="myInput" onkeyup="myFunction()" placeholder="Search for blog titles..." title="Type in a blog title"> -->
+        <div class="blog_searchbar_container">
+            <input style='width: 89%;
+            height: 43px;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #555353;
+            border-radius: 5px;
+            outline: none;
+            margin-right: 10px;' class="blog_searchbar_item" id='blog_search_input' type="search" placeholder='Search'>
+            <i style='font-size: 26px;color: #ffffff;' class="fa blog_search_btn">&#xf002;</i>
+
+        </div>
+    </div>
+
+    <div class="blog" id="blog-list">
+        {% for blog in all_blogs %}
+        <div class="container blog-item" id="blog-{{ blog.id }}">
+            <div class="img-box">
+                <a href="{% url 'blog_detail' blog.blog_slug %}">
+                    {% if blog.blog_images %}
+                    <img src="{{ blog.blog_images.url }}" alt="Blog Image">
+                    {% else %}
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxtyFnNn3bAONZaKFnGAShIPXks2vmxALM7g&s"
+                        alt="Default Blog Image">
+                    {% endif %}
+                </a>
+            </div>
+    
+            <div class="detail">
+                <div class="user-flex">
+                    <div class="blog-user">
+                        <h4>{{ blog.blog_user_name }}</h4>
+                    </div>
+                    <p>{{ blog.blog_date }}</p>
+                </div>
+                <h3>
+                    <a style='text-decoration: none;' href="{% url 'blog_detail' blog.blog_slug %}">
+                        {{ blog.blog_name|truncatewords:13 }}
+                    </a>
+                </h3>
+                <p>{{ blog.blog_description|truncatewords:15|safe }}</p>
+                <hr>
+                <div class="user-flex">
+                    <div class="blog-user">
+                        <span style="font-size: 22px; color: blue; cursor: pointer; margin-top: 35px;"
+                            onclick="openPopup('{{ blog.blog_slug }}')">
+                            {{ blog.blog_comments_count }} Comments
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    
+    <!-- Comment Popup (hidden by default) -->
+    <div class="popup-overlay" id="comment-popup" style="display: none;">
+        <div class="popup-container">
+            <button class="close-popup" onclick="closePopup()">Close</button>
+            <h3>Add a Comment</h3>
+            <form id="popup-form">
+                {% csrf_token %}
+                <input type="hidden" id="popup-blog-slug" name="blog_slug">
+                <div class="form-group">
+                    <label for="popup-name">Name:</label>
+                    <input type="text" id="popup-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="popup-comment">Comment:</label>
+                    <textarea id="popup-comment" name="comment" required></textarea>
+                </div>
+                <button type="submit">Add Comment</button>
+            </form>
+        </div>
+    </div>
+    
+
+    <style>
+        /* Overlay background */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        /* Popup container */
+        .popup-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            position: relative;
+        }
+
+        /* Close button */
+        .close-popup {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: none;
+            border: none;
+            font-size: 18px;
+            color: red;
+            cursor: pointer;
+        }
+
+        /* Form styles */
+        .popup-container h3 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .popup-container .form-group {
+            margin-bottom: 15px;
+        }
+
+        .popup-container label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .popup-container input,
+        .popup-container textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .popup-container button {
+            padding: 10px 15px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .popup-container button:hover {
+            background-color: darkblue;
+        }
+    </style>
+
+    <script>
+        function openPopup(blogSlug) {
+            // Open the popup
+            const popup = document.getElementById('comment-popup');
+            popup.style.display = 'flex';
+    
+            // Set the blog slug in the hidden input
+            document.getElementById('popup-blog-slug').value = blogSlug;
+        }
+    
+        function closePopup() {
+            // Close the popup
+            const popup = document.getElementById('comment-popup');
+            popup.style.display = 'none';
+        }
+    
+        document.getElementById('popup-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+    
+            const formData = new FormData(this);
+            fetch("{% url 'add_comment' %}", {
+                method: 'POST',
+                body: formData,
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.message) {
+                        alert(data.message);
+    
+                        // Update the comment count dynamically
+                        const blogSlug = formData.get('blog_slug');
+                        const commentSpan = document.querySelector(`span[onclick="openPopup('${blogSlug}')"]`);
+                        commentSpan.textContent = `${data.new_comment_count} Comments`;
+    
+                        closePopup();
+                    } else {
+                        alert(data.error || "An error occurred");
+                    }
+                });
+        });
+    </script>
+    
+
+
+    <div id="pagination">
+        <button id="prevBtn" onclick="changePage(-1)"><img style="width: 20px;"
+                src="https://cdn-icons-png.flaticon.com/256/3183/3183354.png"></button>
+        <span id="page-number">Page 1</span>
+        <button id="nextBtn" onclick="changePage(1)"><img style="width: 20px;"
+                src="https://cdn-icons-png.flaticon.com/256/664/664866.png"></i></button>
+    </div>
+
+
+    <script src="blog.js"></script>
+    <script>
+        document.getElementById('blog_search_input').addEventListener('keyup', function () {
+            // Get the search query
+            const query = this.value.toLowerCase();
+
+            // Get all the blog items
+            const blogItems = document.querySelectorAll('.blog-item');
+
+            // Loop through each blog item and filter based on the heading
+            blogItems.forEach(item => {
+                const heading = item.querySelector('h3').textContent.toLowerCase();
+                if (heading.includes(query)) {
+                    item.style.display = ''; // Show the blog item
+                } else {
+                    item.style.display = 'none'; // Hide the blog item
+                }
+            });
+        });
+
+    </script>
+
+
+    <style>
+        .blog-search {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .blog-search input {
+            width: 50%;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            outline: none;
+            margin-right: 10px;
+        }
+
+        .blog-search i {
+            font-size: 20px;
+            color: #555;
+        }
+
+        .blog {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 35px;
+            width: 91%;
+            margin: 0 auto;
+        }
+
+        .container {
+            background-color: #fff;
+            border: 1px solid #ddd;
+
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+
+        .img-box {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .container:hover .img-box img {
+            transform: scale(1.05);
+        }
+
+        .detail {
+            padding: 15px;
+            line-height: 1;
+        }
+
+        .detail h4 {
+            font-weight: lighter;
+        }
+
+        .user-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            margin-top: -24px;
+        }
+
+        .blog-user {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .blog-user img {
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            border: 2px solid #ddd;
+        }
+
+        .blog-user h4 {
+            font-size: 1.5rem;
+            color: #2c098e;
+        }
+
+        .user-flex p {
+            font-size: 0.9rem;
+            color: #999;
+        }
+
+        .detail h3 {
+            font-size: 1.5rem;
+            margin-top: -19px;
+            color: #222;
+            margin-bottom: -11px;
+            transition: color 0.3s ease;
+        }
+
+        .container:hover h3 {
+            color: orange;
+        }
+
+        .detail p {
+            font-size: 1.2rem;
+            color: #0d054b;
+            font-weight: 600;
+            line-height: 1.8;
+        }
+
+        .highlight {
+            background-color: rgba(196, 196, 208, 0.56);
+            color: black;
+            font-weight: bold;
+        }
+
+        #pagination {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #pagination button {
+            padding: 10px;
+            margin: 10px;
+            border: none;
+            background-color: #ddd;
+            color: black;
+            cursor: pointer;
+        }
+
+        #pagination button:hover {
+            background-color: #bbb;
+        }
+
+        #pagination span {
+            font-size: 22px;
+            margin: 0 10px;
+        }
+
+
+        @media (max-width: 768px) {
+            .blog-search input {
+                width: 80%;
+            }
+
+            .blog {
+                grid-template-columns: 1fr;
+            }
+
+            .img-box {
+                height: 200px;
+            }
+        }
+
+        @media (max-width:480px) {
+            .blog-search input {
+                width: 100%;
+            }
+
+            .blog-search {
+                margin: 0 0 20px 0;
+            }
+
+            .blog {
+                grid-template-columns: 1fr;
+                margin: 0 auto;
+            }
+        }
+    </style>
+
+
+    <script>
+        const itemsPerPage = 4;
+        let currentPage = 1;
+        let filteredItems = Array.from(document.querySelectorAll(".blog-item"));
+
+        function displayBlogs() {
+            const startIndex = (currentPage - 1) * itemsPerPage;
+            const endIndex = startIndex + itemsPerPage;
+
+            filteredItems.forEach((item, index) => {
+                if (index >= startIndex && index < endIndex) {
+                    item.style.display = "";
+                } else {
+                    item.style.display = "none";
+                }
+            });
+
+            updatePagination();
+        }
+
+        function updatePagination() {
+            const totalPages = Math.ceil(filteredItems.length / itemsPerPage);
+            document.getElementById("page-number").textContent = `Page ${currentPage}`;
+            document.getElementById("prevBtn").disabled = currentPage === 1;
+            document.getElementById("nextBtn").disabled = currentPage === totalPages;
+        }
+
+        function changePage(direction) {
+            currentPage += direction;
+
+            if (currentPage < 1) currentPage = 1;
+            const totalPages = Math.ceil(filteredItems.length / itemsPerPage);
+            if (currentPage > totalPages) currentPage = totalPages;
+
+            displayBlogs();
+        }
+
+        function myFunction() {
+            const input = document.getElementById("myInput").value.toUpperCase();
+            const allItems = Array.from(document.querySelectorAll(".blog-item"));
+
+            filteredItems = allItems.filter(item => {
+                const title = item.querySelector("h3").textContent.toUpperCase();
+                return title.includes(input);
+            });
+
+            currentPage = 1;
+            displayBlogs();
+        }
+
+        displayBlogs();
+
+    </script>
+
+
+
+    <div style="text-align: center;background: #2a2a59;;padding: 50px;margin-top: 100px;">
+        <h1 style="color: white;   font-size: 38px;">Book a Free Site Visit </h1>
+        <p style="font-size: 24px;
+                    line-height: 38px;
+                    margin-top: 40px;
+                    color: #cbc6c6; margin-bottom:39px">Each demo built with Teba will look different. You can
+            customize
+            anything <br>
+            appearance of your website with only a few clicks</p>
+        <a href="/projects" style=" background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);;
+                        padding: 16px;
+                        margin-top: 53px;
+                        border-radius: 3px;
+                        font-size: 18px;
+                        color: white;
+                        font-weight:500; text-decoration: none;">Let's Start a Project </a>
+    </div>
+
+    <div style="width: 100%; margin: 0 auto;background-color: rgb(242, 242, 242);">
+        <footer>
+            <div class="footer-section">
+                <h3><a href="/">Main Pages</a></h3>
+                <div style="display: flex; gap: 50px;">
+                    <div>
+                        <p><a href="/">Home </a></p>
+                        <p><a href="/about_us">About Us</a></p>
+                        <p><a href="/our_guarantee_page">Services</a></p>
+                    </div>
+                    <div>
+                        <p><a href="/blogs">Blogs</a></p>
+                        <p><a href="/projects">Projects</a></p>
+                        <p><a href="/contact">Contact Us</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3><a href="/">Sub Pages</a></h3>
+                <div style="display: flex; gap: 50px;">
+                    <div>
+                        <p><a href="/Residential_Solar_Solutions">Residential</a></p>
+                        <p><a href="/Commercial_Solar_Solutions">Commercial</a></p>
+                        <p><a href="/Industrial_service">Industrial </a></p>
+                        <p><a href="/learning_center">Learn More</a></p>
+                        <p><a href="/faq">FAQ'S</a></p>
+                    </div>
+                    <div>
+                        <p><a href="/on_grid_system">On Grid System</a></p>
+                        <p><a href="/our_guarantee_page"> Our Promise</a></p>
+                        <p><a href="/why_rising_sun">Why Rising Sun</a></p>
+                        <p><a href="/certified_installer_page">Certificates</a></p>
+                        <p><a href="/careers"> Careers </a></p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>
+                    <span><a style="text-decoration: none; color: black;" target="_blank" aria-label="+91 702 121 3467"
+                            href="https://wa.me/+917021213467">+91 702 121 3467</a></span>
+                </p>
+                <p>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=risingsunelect@gmail.com" target="_blank">
+                        risingsunelect@gmail.com
+                    </a>
+                </p>
+                <p class="_risingsun_contact_form_paragraph" style='margin-top:15px;'>
+
+                    <span style="font-weight: 600;color: #ff9900;">FOLLOW US ON SOCIAL MEDIA </span><br>
+
+                    <span><a target="_blank" aria-label="+91 702 121 3467" href="https://wa.me/+917021213467"><img
+                                style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/2504/2504957.png"></a></span>
+
+                    <span>
+                        <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+                            <img style="width: 30px; margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png" alt="LinkedIn">
+                        </a>
+                    </span>
+
+                    <span> <a target="_blank" href="https://www.facebook.com/Risingsunelectric"><img
+                                style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/2504/2504903.png"></span></a>
+
+                    <span><a target="_blank" href="https://x.com/sahil312457"><img style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/25/25347.png"></span></a>
+
+                    <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img
+                                style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+
+                    <span><a target="_blank" href="https://pin.it/1Xqzm7SeG"><img style="width: 30px;margin: 7px;"
+                                src="https://cdn-icons-png.flaticon.com/256/2504/2504932.png"></a></span>
+
+                </p>
+            </div>
+        </footer>
+    </div>
+
+
+
+    <style>
+        /* footer */
+
+        footer {
+            padding: 20px;
+            margin: 0 auto;
+            width: 91%;
+            background-color: rgb(242, 242, 242);
+            color: #000000;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .footer-section {
+            flex: 1 1 20%;
+            margin: 10px;
+            min-width: 150px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            margin: 0;
+            color: #000000;
+            font-size: 20px;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            text-decoration: underline;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            margin-right: 10px;
+        }
+
+
+        .footer-section p :hover {
+            color: #0000ff;
+            text-decoration: none;
+
+        }
+
+
+        @media (max-width: 768px) {
+            footer {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-section {
+                flex: 1 1 100%;
+                text-align: center;
+            }
+
+            .logo {
+                justify-content: center;
+            }
+        }
+    </style>
+</body>
+
+</html>

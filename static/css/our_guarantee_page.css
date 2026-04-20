@@ -1,0 +1,537 @@
+
+.risingsun-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    color: #0000ff;
+    padding: 0.8em 1.5em;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 97%;
+    z-index: 1000;
+}
+
+/* Logo Styling */
+.risingsun-navbar-logo img {
+    width: 170px;
+    height: auto;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Menu Button for Mobile */
+.risingsun-navbar-toggle {
+    display: none;
+    font-size: 1.8em;
+    color: #0000ff;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.risingsun-navbar-toggle:hover {
+    color: #238524;
+}
+
+/* Main Menu Styling */
+.risingsun-menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.risingsun-menu li a {
+    color: #242456;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-family: Arial, sans-serif;
+}
+
+.risingsun-menu li a:hover {
+    color: #000000;
+}
+
+/* Dropdown Menu */
+.risingsun-dropdown {
+    border-top: 3px solid #e17408;
+    display: none;
+    width: 255px;
+    font-size: 19px;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    padding: 0.5em 0;
+    margin: 0;
+    z-index: 100;
+}
+
+.risingsun-dropdown li {
+    margin: 0;
+}
+
+.risingsun-dropdown li a {
+    display: block;
+    padding: 0.5em 1em;
+    color: #0000ff;
+    text-decoration: none;
+    font-size: 0.9em;
+    font-family: inherit;
+    transition: background-color 0.3s;
+}
+
+.risingsun-dropdown li a:hover {
+    background-color: #f0f0f0;
+}
+
+/* Show Dropdown on Hover */
+.risingsun-menu .dropdown:hover .risingsun-dropdown {
+    display: block;
+}
+
+/* Position Dropdown for Parent Menu Items */
+.risingsun-menu .dropdown {
+    position: relative;
+}
+
+/* Mobile and Tablet Responsive Styles */
+@media (max-width: 1024px) {
+    .risingsun-navbar {
+        padding: 0.6em 1em;
+    }
+
+    .risingsun-navbar-logo img {
+        width: 140px;
+    }
+
+    .risingsun-navbar-toggle {
+        display: block;
+    }
+
+    .risingsun-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 79%;
+        left: 0;
+        background-color: #ffffff;
+        width: 100%;
+        padding: 1em;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        z-index: 100;
+    }
+
+    .risingsun-menu.active {
+        display: flex;
+    }
+
+    .risingsun-menu li {
+        margin-bottom: 0.8em;
+    }
+
+    .risingsun-dropdown {
+        position: static;
+        box-shadow: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .risingsun-navbar-logo img {
+        width: 120px;
+    }
+
+    .risingsun-navbar-toggle {
+        font-size: 1.5em;
+    }
+
+    .risingsun-menu li a {
+        font-size: 0.9em;
+    }
+    
+.risingsun-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    color: #0000ff;
+    padding: 0.8em 1.5em;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 92%;
+    z-index: 1000;
+}
+}
+
+@media (max-width: 480px) {
+    .risingsun-navbar-logo img {
+        width: 100px;
+    }
+
+    .risingsun-navbar-toggle {
+        font-size: 1.2em;
+    }
+
+    .risingsun-menu li a {
+        font-size: 1em;
+    }
+}
+
+
+
+/* top title CSS  */
+
+.our_guaration_top_title{
+    text-align: center;
+    font-size: 2.3rem;
+}
+
+@media screen and (max-width: 768px) {
+    .our_guaration_top_title{
+        text-align: center;
+        font-size:1.5rem;
+    }
+}
+
+
+
+
+/* 
+<!-- thirt section CSS --> */
+
+    /* Container */
+    .risingsun-slider-containermain {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f0f0f0;
+        overflow: hidden;
+    }
+
+    .risingsun-slider-container {
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Slider */
+    .risingsun-slider {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .risingsun-slide {
+        flex: 0 0 100%;
+        width: 100%;
+        position: relative;
+    }
+
+    /* img */
+    .risingsun-slide img {
+        width: 100%;
+        height: auto;
+        max-height: 500px;
+        object-fit: cover;
+    }
+
+    /* Overlay */
+    .risingsun-img-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+
+    /* Slide Content */
+    .risingsun-slide-content {
+        position: absolute;
+        bottom: 15%;
+        left: 5%;
+        color: white;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+        z-index: 2;
+    }
+
+    .risingsun-slide-content h2 {
+        margin: 0;
+        font-size: 3vw;
+    }
+
+    .risingsun-slide-content p {
+        margin: 5px 0;
+        line-height: 1.5;
+        font-size: 1.5vw;
+    }
+
+    .risingsun-btn {
+        padding: 10px;
+        font-size: 1.2vw;
+        width: 220px;
+        margin: 10px 5px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .risingsun-btn-inquire {
+        background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+        color: #fff;
+    }
+
+    .risingsun-btn-learnmore {
+        background: #fff;
+        color: #000;
+    }
+
+    /* Responsive Styles */
+    @media screen and (max-width: 1024px) {
+        .risingsun-slide-content {
+            bottom: 12%;
+        }
+
+        .risingsun-slide-content h2 {
+            font-size: 4vw;
+        }
+
+        .risingsun-slide-content p {
+            font-size: 2vw;
+        }
+
+        .risingsun-btn {
+            font-size: 1.8vw;
+            width: 140px;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        .risingsun-slide img {
+            max-height: 400px;
+        }
+
+        .risingsun-slide-content {
+            bottom: 10%;
+        }
+
+        .risingsun-slide-content h2 {
+            font-size: 5vw;
+        }
+
+        .risingsun-slide-content p {
+            font-size: 2.5vw;
+        }
+
+        .risingsun-btn {
+            font-size: 2.5vw;
+            width: 130px;
+        }
+    }
+
+    @media screen and (max-width: 480px) {
+        .risingsun-slide img {
+            max-height: 300px;
+        }
+        .risingsun-slide {
+            flex: 0 0 100%;
+            width: 100%;
+            position: relative;
+            margin-top: 75px;
+        }
+        .risingsun-slide-content {
+            bottom: 5%;
+        }
+
+        .risingsun-slide-content h2 {
+            font-size: 6vw;
+        }
+
+        .risingsun-slide-content p {
+            font-size: 2vw;
+        }
+
+        .risingsun-btn {
+            font-size: 3.5vw;
+            width: 120px;
+        }
+    }
+
+       
+        /* Timeline Container */
+        .risingsun_our_guarantee_pages_timeline-container {
+            position: relative;
+            width: 91%;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Middle Line */
+        .risingsun_our_guarantee_pages_timeline-container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 4px;
+            height: 100%;
+            background-color: #e68c41;
+            transform: translateX(-50%);
+        }
+
+        /* Step */
+        .risingsun_our_guarantee_pages_step {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            margin: 30px 0;
+        }
+
+        /* Textbox Styling */
+        .risingsun_our_guarantee_pages_textbox {
+            position: relative;
+            width: 40%;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Step Title */
+        .risingsun_our_guarantee_pages_title {
+            color:rgb(0, 0, 0);
+            font-size: 1.8em;
+            font-weight: bold;
+            text-align: left;
+            margin-bottom: 10px;
+        }
+
+        /* Step Description */
+        .risingsun_our_guarantee_pages_description {
+            color: #000000;
+            font-size: 1.4em;
+            text-align: justify;
+            hyphens: auto;
+            line-height: 34px;
+        }
+
+        /* Icon */
+        .risingsun_our_guarantee_pages_icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 40px;
+            height: 40px;
+            background-color: #ffffff;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transform: translate(-50%, -50%);
+            font-size: 1.2em;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Left Steps */
+        .risingsun_our_guarantee_pages_step:nth-child(odd) .risingsun_our_guarantee_pages_textbox {
+            text-align: right;
+            margin-right: auto;
+        }
+
+        /* Right Steps */
+        .risingsun_our_guarantee_pages_step:nth-child(even) .risingsun_our_guarantee_pages_textbox {
+            text-align: left;
+            margin-left: auto;
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 768px) {
+            .risingsun_our_guarantee_pages_step {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .risingsun_our_guarantee_pages_textbox {
+                width: 90%;
+                text-align: center;
+                margin: 10px auto;
+            }
+
+            .risingsun_our_guarantee_pages_icon {
+                position: relative;
+                margin: 10px 0;
+            }
+
+            /* Ensure the timeline line is still centered on small devices */
+            .risingsun_our_guarantee_pages_timeline-container::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            /* Move all steps to the right side of the timeline line */
+            .risingsun_our_guarantee_pages_step {
+                flex-direction: column;
+                align-items: flex-start; /* Align text to the left side */
+            }
+
+            .risingsun_our_guarantee_pages_step .risingsun_our_guarantee_pages_textbox {
+                text-align: left;
+                margin-left: 50%; /* Move the step box to the right side */
+            }
+
+            .risingsun_our_guarantee_pages_step .risingsun_our_guarantee_pages_icon {
+                left: 50%; /* Move the icons to the right side */
+            }
+
+            /* Additional adjustments if necessary */
+            .risingsun_our_guarantee_pages_step:nth-child(odd) .risingsun_our_guarantee_pages_textbox {
+                margin-left: auto;
+            }
+
+            .risingsun_our_guarantee_pages_step:nth-child(even) .risingsun_our_guarantee_pages_textbox {
+                margin-right: auto;
+            }
+            .risingsun_our_guarantee_pages_title {
+                color:rgb(0, 0, 0);
+                font-size: 1.4em;
+                font-weight: bold;
+                text-align: left;
+                margin-bottom: 10px;
+            }
+            .risingsun_our_guarantee_pages_description {
+                color: #000000;
+                font-size: 1.1em;
+                text-align: justify;
+                hyphens: auto;
+                line-height: 34px;
+            }
+        }
+
+
+
+
+        .our_promise_rightside_img{
+            width: 550px;
+            filter: drop-shadow(7px 7px 1px #f57c00);
+            font-size: 32px;
+        }
+
+        @media screen and (max-width: 768px) {
+        
+        .our_promise_rightside_img {
+            width: 300px;
+            margin: 0 auto;
+            font-size: 32px;
+        }
+    }
+ 

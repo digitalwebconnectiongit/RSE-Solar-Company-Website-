@@ -1,0 +1,628 @@
+<style>
+    body {
+        font-family: system-ui;
+    }
+</style>
+    <div
+        style=" position: fixed;right: 10px;  top: 88%; background-color: black; text-align: center;border-radius: 8px;">
+        <span><a target="_blank" aria-label="+91 702 121 3467" href="https://wa.me/+917021213467"><img
+                    style="width: 30px;margin: 7px;"
+                    src="https://cdn-icons-png.flaticon.com/256/2504/2504957.png"></a></span>
+
+        <span>
+            <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+                <img style="width: 30px; margin: 7px;" src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png"
+                    alt="LinkedIn">
+            </a>
+        </span>
+
+        <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img style="width: 30px;margin: 7px;"
+                    src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+    </div>
+
+    <style>
+        /* General Navbar Styling */
+        .risingsun-navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #ffffff;
+            color: #0000ff;
+            padding: 0.8em 1.5em;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 97%;
+            z-index: 1000;
+        }
+
+        /* Logo Styling */
+        .risingsun-navbar-logo img {
+            width: 170px;
+            height: auto;
+            transition: all 0.3s ease-in-out;
+        }
+
+        /* Menu Button for Mobile */
+        .risingsun-navbar-toggle {
+            display: none;
+            font-size: 1.8em;
+            color: #0000ff;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .risingsun-navbar-toggle:hover {
+            color: #238524;
+        }
+
+        /* Main Menu Styling */
+        .risingsun-menu {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .risingsun-menu li a {
+            color: #242456;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-family: Arial, sans-serif;
+        }
+
+        .risingsun-menu li a:hover {
+            color: #000000;
+        }
+
+        /* Dropdown Menu */
+        .risingsun-dropdown {
+            border-top: 3px solid #e17408;
+            display: none;
+            width: 255px;
+            font-size: 19px;
+            position: absolute;
+            left: 0;
+            top: 100%;
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            list-style: none;
+            padding: 0.5em 0;
+            margin: 0;
+            z-index: 100;
+        }
+
+        .risingsun-dropdown li {
+            margin: 0;
+        }
+
+        .risingsun-dropdown li a {
+            display: block;
+            padding: 0.5em 1em;
+            color: #0000ff;
+            text-decoration: none;
+            font-size: 0.9em;
+            font-family: inherit;
+            transition: background-color 0.3s;
+        }
+
+        .risingsun-dropdown li a:hover {
+            background-color: #f0f0f0;
+        }
+
+        /* Show Dropdown on Hover */
+        .risingsun-menu .dropdown:hover .risingsun-dropdown {
+            display: block;
+        }
+
+        /* Position Dropdown for Parent Menu Items */
+        .risingsun-menu .dropdown {
+            position: relative;
+        }
+
+        /* Mobile and Tablet Responsive Styles */
+        @media (max-width: 1024px) {
+            .risingsun-navbar {
+                padding: 0.6em 1em;
+            }
+
+            .risingsun-navbar-logo img {
+                width: 140px;
+            }
+
+            .risingsun-navbar-toggle {
+                display: block;
+            }
+
+            .risingsun-menu {
+                display: none;
+                border-top: 3px solid orangered;
+                flex-direction: column;
+                position: absolute;
+                top: 78%;
+                left: 0;
+                background-color: #ffffff;
+                width: 100%;
+                padding: 1em;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+                z-index: 100;
+            }
+
+            .risingsun-menu.active {
+                display: flex;
+            }
+
+            .risingsun-menu li {
+                margin-bottom: 0.8em;
+            }
+
+            .risingsun-dropdown {
+                position: static;
+                box-shadow: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .risingsun-navbar-logo img {
+                width: 120px;
+            }
+
+            .risingsun-navbar-toggle {
+                font-size: 1.5em;
+            }
+
+            .risingsun-menu li a {
+                font-size: 0.9em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .risingsun-navbar-logo img {
+                width: 100px;
+            }
+
+            .risingsun-navbar-toggle {
+                font-size: 1.2em;
+            }
+
+            .risingsun-menu li a {
+                font-size: 1em;
+            }
+        }
+    </style>
+
+
+    <!-- Navbar -->
+    <nav class="risingsun-navbar">
+        <div class="risingsun-navbar-logo">
+            <a href="/">
+                <img src="https://static.wixstatic.com/media/a2a66b_c44b8f1b69aa45718fc476023b22d8fc~mv2.png/v1/fill/w_206,h_105,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Rising_edited.png"
+                    alt="Logo">
+            </a>
+        </div>
+        <button class="risingsun-navbar-toggle" aria-label="Toggle Menu">
+            ☰
+        </button>
+        <ul class="risingsun-menu">
+            <li><a href="/">Home</a></li>
+            <li class="dropdown">
+                <a href="/">About Us</a>
+                <ul class="risingsun-dropdown">
+                    <li><a href="/about_us">ABOUT US</a></li>
+                    <li><a href="/why_rising_sun">WHY RISING SUN</a></li>
+                    <li><a href="/review_page">CUSTOMER REVIEWS</a></li>
+                    <li><a href="/teacareersm">CAREERS</a></li>
+                    <li><a href="/certified_installer_page">REC CERTIFIED </a></li>
+                    <!-- <li><a href="/blogs">BLOGS </a></li> -->
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="/">Services</a>
+                <ul class="risingsun-dropdown">
+                    <li><a href="/Industrial_service">Industrial Solar Solutions</a></li>
+                    <li><a href="/Commercial_Solar_Solutions">Commercial Solar Solutions</a></li>
+                    <li><a href="/Residential_Solar_Solutions">Residential Solar Solutions</a></li>
+
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="/">Solar</a>
+                <ul class="risingsun-dropdown">
+                    <li><a href="/on_grid_system">ON GRID SYSTEM</a></li>
+                    <li><a href="/our_guarantee_page">OUR PROMISE</a></li>
+                </ul>
+            </li>
+            <li><a href="/blogs">Blogs</a></li>
+            <li class="dropdown">
+                <a href="/">Support</a>
+                <ul class="risingsun-dropdown">
+                    <li><a href="/faq">FAQS</a></li>
+                    <li><a href="/learning_center">SOLAR INSIGHTS</a></li>
+                </ul>
+            </li>
+            <li><a href="/projects">Projects</a></li>
+            <li><a style="background: #242456; color: white; padding: 10px 20px;" href="/contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- JavaScript for Responsive Menu -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menu = document.querySelector('.risingsun-menu');
+            const toggleButton = document.querySelector('.risingsun-navbar-toggle');
+
+            toggleButton.addEventListener('click', () => {
+                menu.classList.toggle('active');
+            });
+
+            // Close the menu if clicking outside
+            document.addEventListener('click', (event) => {
+                if (!menu.contains(event.target) && !toggleButton.contains(event.target)) {
+                    menu.classList.remove('active');
+                }
+            });
+        });
+    </script>
+
+
+
+
+
+
+<div class="blog_detail_page_sec_container">
+    <!-- Blog Image -->
+    <div class="blog_detail_page_sec_image">
+        {% if blog.blog_images %}
+            <img src="{{ blog.blog_images.url }}" alt="Blog Image">
+        {% else %}
+            <img src="https://wmmedia.sgp1.cdn.digitaloceanspaces.com/blog.png" alt="Default Blog Image">
+        {% endif %}
+    </div>
+
+    <!-- Blog Content -->
+    <div class="blog_detail_page_sec_content">
+        <!-- Blog Title -->
+        <h1 class="blog_detail_page_sec_title">{{ blog.blog_name }}</h1>
+
+        <!-- User Name & Date -->
+        <div class="blog_detail_page_sec_meta">
+            <span class="blog_detail_page_sec_user">
+                <img src="https://www.iconpacks.net/icons/2/free-user-icon-3296-thumb.png" 
+                     alt="User Icon" class="blog_detail_page_sec_user_icon">
+                {{ blog.blog_user_name }}
+            </span>
+            <span class="blog_detail_page_sec_date" style='font-size: 24px;'>{{ blog.blog_date }}</span>
+        </div>
+
+        <!-- Blog Description -->
+        <p class="blog_detail_page_sec_description">{{ blog.blog_description|safe }}</p>
+
+
+<br><br><br>
+        <hr>
+        <!-- Comments Section -->
+        <h3 class="blog_detail_page_sec_comments_title" style="color:rgb(13, 13, 166)"><span >Comments</span> (<span id="comment-count">{{ blog.blog_comments_count }}</span>)</h3>
+        <div id="comments" class="blog_detail_page_sec_comments">
+            {% for comment in comments %}
+            <p><strong>{{ comment.user_name }}</strong>: {{ comment.comment_text }}</p>
+            {% endfor %}
+        </div>
+
+        <!-- Add a Comment Form -->
+        <h3 class="blog_detail_page_sec_add_comment_title">Add a Comment</h3>
+        <form id="comment-form" class="blog_detail_page_sec_form">
+            {% csrf_token %}
+            <input type="hidden" name="blog_slug" value="{{ blog.blog_slug }}">
+
+            <label for="name">Name:</label>
+            <input type="text" name="name" required class="blog_detail_page_sec_input"><br>
+
+            <label for="comment">Comment:</label>
+            <textarea name="comment" required class="blog_detail_page_sec_textarea"></textarea><br>
+
+            <button type="submit" class="blog_detail_page_sec_button">Submit</button>
+        </form>
+    </div>
+</div>
+
+<script>
+document.getElementById("comment-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+    
+    let formData = new FormData(this);
+    fetch("{% url 'add_comment' %}", {
+        method: "POST",
+        body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.message) {
+            alert(data.message);
+
+            // Update the comment count dynamically
+            document.getElementById("comment-count").textContent = data.new_comment_count;
+
+            // Append new comment dynamically
+            let newComment = document.createElement("p");
+            newComment.innerHTML = `<strong>${formData.get('name')}</strong>: ${formData.get('comment')}`;
+            document.getElementById("comments").appendChild(newComment);
+
+            // Clear the form fields
+            document.querySelector("input[name='name']").value = "";
+            document.querySelector("textarea[name='comment']").value = "";
+        } else {
+            alert(data.error || "An error occurred");
+        }
+    })
+    .catch(error => console.error("Error:", error));
+});
+</script>
+
+
+<style>
+
+    .blog_detail_page_sec_user {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 27px;
+        color: rgb(3, 3, 74);
+    }
+    
+    .blog_detail_page_sec_user_icon {
+        width: 50px;
+        height: 50px;
+    }
+    
+.blog_detail_page_sec_container {
+    width: 90%;
+    margin: 120px auto;
+    text-align: left;
+}
+
+.blog_detail_page_sec_image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.blog_detail_page_sec_content {
+    padding: 20px;
+}
+
+.blog_detail_page_sec_title {
+    font-size: 26px;
+    margin-top: 10px;
+}
+
+.blog_detail_page_sec_meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.blog_detail_page_sec_description {
+    text-align: justify;
+}
+
+.blog_detail_page_sec_comments {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.blog_detail_page_sec_form {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.blog_detail_page_sec_input, 
+.blog_detail_page_sec_textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.blog_detail_page_sec_button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+</style>
+
+
+<br><br>
+
+
+
+<div style="text-align: center;background: #2a2a59;;padding: 50px;margin-top: 100px;">
+    <h1 style="color: white;   font-size: 38px;">Book a Free Site Visit </h1>
+    <p style="font-size: 24px;
+                line-height: 38px;
+                margin-top: 40px;
+                color: #cbc6c6; margin-bottom:39px">Each demo built with Teba will look different. You can
+        customize
+        anything <br>
+        appearance of your website with only a few clicks</p>
+    <a href="projects" style=" background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);;
+                    padding: 16px;
+                    margin-top: 53px;
+                    border-radius: 3px;
+                    font-size: 18px;
+                    color: white;
+                    font-weight:500; text-decoration: none;">Let's Start a Project </a>
+</div>
+
+<div style="width: 100%; margin: 0 auto;background-color: rgb(242, 242, 242);">
+    <footer>
+        <div class="footer-section">
+            <h3><a href="/">Main Pages</a></h3>
+            <div style="display: flex; gap: 50px;">
+                <div>
+                    <p><a href="/">Home </a></p>
+                    <p><a href="/about_us">About Us</a></p>
+                    <p><a href="/our_guarantee_page">Services</a></p>
+                </div>
+                <div>
+                    <p><a href="/blogs">Blogs</a></p>
+                    <p><a href="/projects">Projects</a></p>
+                    <p><a href="/contact">Contact Us</a></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <h3><a href="/">Sub Pages</a></h3>
+            <div style="display: flex; gap: 50px;">
+                <div>
+                    <p><a href="/Residential_Solar_Solutions">Residential</a></p>
+                    <p><a href="/Commercial_Solar_Solutions">Commercial</a></p>
+                    <p><a href="/Industrial_service">Industrial </a></p>
+                    <p><a href="/learning_center">Learn More</a></p>
+                    <p><a href="/faq">FAQ'S</a></p>
+                </div>
+                <div>
+                    <p><a href="/on_grid_system">On Grid System</a></p>
+                    <p><a href="/our_guarantee_page"> Our Promise</a></p>
+                    <p><a href="/why_rising_sun">Why Rising Sun</a></p>
+                    <p><a href="/certified_installer_page">Certificates</a></p>
+                    <p><a href="/careers"> Careers </a></p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>
+                <span><a style="text-decoration: none; color: black;" target="_blank" aria-label="+91 702 121 3467"
+                        href="https://wa.me/+917021213467">+91 702 121 3467</a></span>
+            </p>
+            <p>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=risingsunelect@gmail.com" target="_blank">
+                    risingsunelect@gmail.com
+                </a>
+            </p>
+            <p class="_risingsun_contact_form_paragraph" style='margin-top:15px;'>
+
+                <span style="font-weight: 600;color: #ff9900;">FOLLOW US ON SOCIAL MEDIA </span><br>
+
+                <span><a target="_blank" aria-label="+91 702 121 3467" href="https://wa.me/+917021213467"><img
+                            style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2504/2504957.png"></a></span>
+
+                <span>
+                    <a target="_blank" href="https://www.linkedin.com/in/sahil-doshi-a825091a">
+                        <img style="width: 30px; margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/3536/3536505.png" alt="LinkedIn">
+                    </a>
+                </span>
+
+                <span> <a target="_blank" href="https://www.facebook.com/Risingsunelectric"><img
+                            style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2504/2504903.png"></span></a>
+
+                <span><a target="_blank" href="https://x.com/sahil312457"><img style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/25/25347.png"></span></a>
+
+                <span><a target="_blank" href="https://www.instagram.com/risingsunelect/"><img
+                            style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2111/2111463.png"></a></span>
+
+
+                <span><a target="_blank" href="https://pin.it/1Xqzm7SeG"><img style="width: 30px;margin: 7px;"
+                            src="https://cdn-icons-png.flaticon.com/256/2504/2504932.png"></a></span>
+
+            </p>
+        </div>
+    </footer>
+</div>
+
+
+
+<style>
+    /* footer */
+
+    footer {
+        padding: 20px;
+        margin: 0 auto;
+        width: 91%;
+        background-color: rgb(242, 242, 242);
+        color: #000000;
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .footer-section {
+        flex: 1 1 20%;
+        margin: 10px;
+        min-width: 150px;
+    }
+
+    .footer-section h3 {
+        margin-bottom: 10px;
+        font-size: 22px;
+    }
+
+    .footer-section p,
+    .footer-section a {
+        margin: 0;
+        color: #000000;
+        font-size: 20px;
+        line-height: 1.6;
+        text-decoration: none;
+    }
+
+    .footer-section a:hover {
+        text-decoration: underline;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+    }
+
+    .logo img {
+        margin-right: 10px;
+    }
+
+
+    .footer-section p :hover {
+        color: #0000ff;
+        text-decoration: none;
+
+    }
+
+
+    @media (max-width: 768px) {
+        footer {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-section {
+            flex: 1 1 100%;
+            text-align: center;
+        }
+
+        .logo {
+            justify-content: center;
+        }
+    }
+</style>

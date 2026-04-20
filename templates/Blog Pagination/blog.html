@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Pagination</title>
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="blog-search">
+        <h1>Blog</h1>
+        <input type="text" id="myInput" onkeyup="myFunction()" placeholder="Search for blog titles..." title="Type in a blog title">
+
+    </div>
+
+    <div class="blog" id="blog-list">
+        
+        <div class="container blog-item">
+            <div class="img-box">
+                <img src="https://th.bing.com/th?id=OIP.D_Tfomt2K5xiO8b_wkBInwHaFj&w=288&h=216&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" alt="solar">
+            </div>
+            <div class="detail">
+                <div class="user-flex">
+                    <div class="blog-user">
+                        <img src="https://th.bing.com/th/id/OIP.NnwCuxdvRIcKJHdTwJtSLwHaHa?pid=ImgDet&w=184&h=184&c=7&dpr=1.3" alt="profile">
+                        <h4>Name</h4>
+                    </div>
+                    <p>26/12/2024</p>
+                </div>
+                <h3>PM Surya Ghar Yojna & Rooftop</h3>
+                <p>As the world increasingly shifts towards renewable energy, solar power has emerged as a viable solution. Rooftop Solar is a choice for...</p>
+            </div>
+        </div>
+
+        <div class="container blog-item">
+            <div class="img-box">
+                <img src="https://th.bing.com/th/id/OIP.BFolE26Fhl-USJshvCu_bAHaE9?w=238&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="solar">
+            </div>
+            <div class="detail">
+                <div class="user-flex">
+                    <div class="blog-user">
+                        <img src="https://th.bing.com/th/id/OIP.NnwCuxdvRIcKJHdTwJtSLwHaHa?pid=ImgDet&w=184&h=184&c=7&dpr=1.3" alt="profile">
+                        <h4>Name</h4>
+                    </div>
+                    <p>26/12/2024</p>
+                </div>
+                <h3>Advancing Renewable Energy in India</h3>
+                <p>India has made significant strides in renewable energy, focusing on solar and wind energy. Rooftop installations are a big part...</p>
+            </div>
+        </div>
+
+        <div class="container blog-item">
+            <div class="img-box">
+                <img src="https://th.bing.com/th/id/OIP.3kK7SafjLYidEjjUJHHyqwHaE8?w=239&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="solar">
+            </div>
+            <div class="detail">
+                <div class="user-flex">
+                    <div class="blog-user">
+                        <img src="https://th.bing.com/th/id/OIP.NnwCuxdvRIcKJHdTwJtSLwHaHa?pid=ImgDet&w=184&h=184&c=7&dpr=1.3" alt="profile">
+                        <h4>Name</h4>
+                    </div>
+                    <p>26/12/2024</p>
+                </div>
+                <h3>The Future of Solar Energy</h3>
+                <p>With more businesses and households adopting solar energy, the future looks promising for renewable energy sources...</p>
+            </div>
+        </div>
+
+        <div class="container blog-item">
+            <div class="img-box">
+                <img src="https://th.bing.com/th/id/OIP.-lckLK3ibJmdfs84iFtG7wHaE8?w=239&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="solar">
+            </div>
+            <div class="detail">
+                <div class="user-flex">
+                    <div class="blog-user">
+                        <img src="https://th.bing.com/th/id/OIP.NnwCuxdvRIcKJHdTwJtSLwHaHa?pid=ImgDet&w=184&h=184&c=7&dpr=1.3" alt="profile">
+                        <h4>Name</h4>
+                    </div>
+                    <p>26/12/2024</p>
+                </div>
+                <h3>The Role of Wind Power in Clean Energy</h3>
+                <p>Wind power is another important component of the clean energy revolution. As technology advances, wind farms are becoming more efficient...</p>
+            </div>
+        </div>
+        
+        <div class="container blog-item">
+            <div class="img-box">
+                <img src="https://th.bing.com/th/id/OIP.-lckLK3ibJmdfs84iFtG7wHaE8?w=239&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="solar">
+            </div>
+            <div class="detail">
+                <div class="user-flex">
+                    <div class="blog-user">
+                        <img src="https://th.bing.com/th/id/OIP.4YnqmI5DMWZRShddHtLtBQHaEK?w=301&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="profile">
+                        <h4>Name</h4>
+                    </div>
+                    <p>26/12/2024</p>
+                </div>
+                <h3>Electric Cars and Their Impact</h3>
+                <p>Electric vehicles are reshaping the automobile industry. They offer cleaner and more sustainable alternatives to traditional vehicles...</p>
+            </div>
+        </div>
+        
+        <div class="container blog-item">
+            <div class="img-box">
+                <img src="https://th.bing.com/th/id/OIP.4YnqmI5DMWZRShddHtLtBQHaEK?w=301&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="solar">
+            </div>
+            <div class="detail">
+                <div class="user-flex">
+                    <div class="blog-user">
+                        <img src="https://th.bing.com/th/id/OIP.NnwCuxdvRIcKJHdTwJtSLwHaHa?pid=ImgDet&w=184&h=184&c=7&dpr=1.3" alt="profile">
+                        <h4>Name</h4>
+                    </div>
+                    <p>26/12/2024</p>
+                </div>
+                <h3>Green Building Innovations</h3>
+                <p>Innovations in green building technologies are helping to create more energy-efficient, environmentally-friendly buildings around the world...</p>
+            </div>
+        </div>
+    </div>
+
+   
+    <div id="pagination">
+        <button id="prevBtn" onclick="changePage(-1)"><i class="fa-solid fa-arrow-left"></i></button>
+        <span id="page-number">Page 1</span>
+        <button id="nextBtn" onclick="changePage(1)"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+
+    <script src="blog.js"></script>
+</body>
+
+</html>

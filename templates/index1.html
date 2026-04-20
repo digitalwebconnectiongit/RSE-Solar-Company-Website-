@@ -1,0 +1,1295 @@
+{% extends 'base.html' %}
+{% block content %}
+
+
+
+<!-- Updated Rising Sun Top New Home Page Slider CSS -->
+
+<style>
+    /* Container */
+    .RSE_Home_top_Video_slider_mainwrapper {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f0f0f0;
+        overflow: hidden;
+    }
+
+    .RSE_Home_top_Video_slider_container {
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .RSE_Home_top_Video_slider_slider {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .RSE_Home_top_Video_slider_slide {
+        flex: 0 0 100%;
+        width: 100%;
+        position: relative;
+    }
+
+    .RSE_Home_top_Video_slider_slide video {
+        width: 100%;
+        height: auto;
+        max-height: 700px;
+        object-fit: cover;
+    }
+
+    .RSE_Home_top_Video_slider_overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+
+    .RSE_Home_top_Video_slider_content {
+        position: absolute;
+        bottom: 15%;
+        left: 5%;
+        color: white;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+        z-index: 2;
+    }
+
+    .RSE_Home_top_Video_slider_content h2 {
+        margin: 0;
+        font-size: 3vw;
+    }
+
+    .RSE_Home_top_Video_slider_content p {
+        margin: 5px 16px;
+        line-height: 0.5;
+        font-size: 1.7vw;
+    }
+
+    .RSE_Home_top_Video_slider_btn {
+        padding: 10px;
+        font-size: 1.2vw;
+        width: 220px;
+        margin: 10px 5px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .RSE_Home_top_Video_slider_btn_inquire {
+        background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+        color: #fff;
+    }
+
+    .RSE_Home_top_Video_slider_btn_learnmore {
+        background: #fff;
+        color: #000;
+    }
+
+    @media screen and (max-width: 1024px) {
+        .RSE_Home_top_Video_slider_content {
+            bottom: 12%;
+        }
+
+        .RSE_Home_top_Video_slider_content h2 {
+            font-size: 4vw;
+        }
+
+        .RSE_Home_top_Video_slider_content p {
+            font-size: 2vw;
+        }
+
+        .RSE_Home_top_Video_slider_btn {
+            font-size: 1.8vw;
+            width: 140px;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        .RSE_Home_top_Video_slider_slide video {
+            max-height: 400px;
+        }
+
+        .RSE_Home_top_Video_slider_content {
+            bottom: 10%;
+        }
+
+        .RSE_Home_top_Video_slider_content h2 {
+            font-size: 5vw;
+        }
+
+        .RSE_Home_top_Video_slider_content p {
+            font-size: 2.5vw;
+        }
+
+        .RSE_Home_top_Video_slider_btn {
+            font-size: 2.5vw;
+            width: 130px;
+        }
+    }
+
+    @media screen and (max-width: 480px) {
+        .RSE_Home_top_Video_slider_slide video {
+            max-height: 300px;
+        }
+
+        .RSE_Home_top_Video_slider_slide {
+            margin-top: 75px;
+        }
+
+        .RSE_Home_top_Video_slider_content {
+            bottom: 5%;
+        }
+
+        .RSE_Home_top_Video_slider_content h2 {
+            font-size: 4vw;
+        }
+        .RSE_Home_top_Video_slider_content h1 {
+            font-size: 4vw;
+        }
+
+
+        .RSE_Home_top_Video_slider_content p {
+            font-size: 3vw;
+        }
+
+        .RSE_Home_top_Video_slider_btn {
+            font-size: 3.5vw;
+            width: 120px;
+        }
+    }
+</style>
+
+<!-- Updated Rising Sun Top New Home Page Slider HTML -->
+
+<div class="RSE_Home_top_Video_slider_mainwrapper">
+    <div class="RSE_Home_top_Video_slider_container">
+        <div class="RSE_Home_top_Video_slider_slider">
+            <!-- Slide 1 -->
+            <div class="RSE_Home_top_Video_slider_slide">
+                <div class="RSE_Home_top_Video_slider_overlay"></div>
+                {% load static %}
+                <video autoplay muted loop>
+                    <source src="{% static 'images/slider_1.mp4' %}" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="RSE_Home_top_Video_slider_content">
+                    <h2>Solar Expertise with hassle-free<br>End to End Solutions.</h2>
+                    <br>
+                    <div style="display: flex;">
+                        <img style="width: 30px; height: 30px;"
+                            src="https://cdn-icons-png.flaticon.com/256/869/869869.png">
+                        <p>Start Your Free Consultation Today!</p>
+                    </div>
+                    <div style="display: flex;">
+                        <img style="width: 30px; height: 30px;"
+                            src="https://cdn-icons-png.flaticon.com/256/869/869869.png">
+                        <p>Maximize ROI with Reduced Energy Bills!</p>
+                    </div>
+                    <button class="RSE_Home_top_Video_slider_btn RSE_Home_top_Video_slider_btn_inquire">
+                        <a style="text-decoration: none; color:white;font-weight:600" href="contact">INQUIRE</a>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="RSE_Home_top_Video_slider_slide">
+                <div class="RSE_Home_top_Video_slider_overlay"></div>
+                {% load static %}
+                <video autoplay muted loop>
+                    <source src="{% static 'images/slider_2.mp4' %}" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="RSE_Home_top_Video_slider_content">
+                    <h2>Affordable Solar, Proven results.</h2>
+                    <br>
+                    <div style="display: flex;">
+                        <img style="width: 30px; height: 30px;"
+                            src="https://cdn-icons-png.flaticon.com/256/869/869869.png">
+                        <p>Innovative Solar EPC services with affordability.</p>
+                    </div>
+                    <div style="display: flex;">
+                        <img style="width: 30px; height: 30px;"
+                            src="https://cdn-icons-png.flaticon.com/256/869/869869.png">
+                        <p>Enquire now!</p>
+                    </div>
+                    <button class="RSE_Home_top_Video_slider_btn RSE_Home_top_Video_slider_btn_inquire">
+                        <a style="text-decoration: none; color:white;font-weight:600" href="contact">INQUIRE</a>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="RSE_Home_top_Video_slider_slide">
+                <div class="RSE_Home_top_Video_slider_overlay"></div>
+                {% load static %}
+                <video autoplay muted loop>
+                    <source src="{% static 'images/slider_3.mp4' %}" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="RSE_Home_top_Video_slider_content">
+                    <h1>Leading Solar EPC Solution For <br>Mumbai’s Rooftop</h1>
+                    <br>
+                    <div style="display: flex;">
+                        <img style="width: 30px; height: 30px;"
+                            src="https://cdn-icons-png.flaticon.com/256/869/869869.png">
+                        <p>Cost-effective solar EPC solutions to maximize savings!</p>
+                    </div>
+                    <div style="display: flex;">
+                        <img style="width: 30px; height: 30px;"
+                            src="https://cdn-icons-png.flaticon.com/256/869/869869.png">
+                        <p>Book a free site visit!</p>
+                    </div>
+                    <button class="RSE_Home_top_Video_slider_btn RSE_Home_top_Video_slider_btn_inquire">
+                        <a style="text-decoration: none; color:white;font-weight:600" href="contact">INQUIRE</a>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Updated Rising Sun Top New Home Page Slider JS -->
+
+<script>
+    const RSE_Home_top_Video_slider_slider = document.querySelector('.RSE_Home_top_Video_slider_slider');
+    const RSE_Home_top_Video_slider_slides = document.querySelectorAll('.RSE_Home_top_Video_slider_slide');
+    let RSE_Home_top_Video_slider_current = 0;
+
+    function RSE_Home_top_Video_slider_next() {
+        RSE_Home_top_Video_slider_current = (RSE_Home_top_Video_slider_current + 1) % RSE_Home_top_Video_slider_slides.length;
+        RSE_Home_top_Video_slider_slider.style.transform = `translateX(-${RSE_Home_top_Video_slider_current * 100}%)`;
+    }
+
+    setInterval(RSE_Home_top_Video_slider_next, 10000);
+</script>
+
+
+
+
+
+
+<!-- Rising Sun Home Page Running Belt Cards CSS -->
+
+<style>
+    .home_counting_cards_slider {
+        background: white;
+        margin-top: 60px;
+        box-shadow: 1px 1px 21px rgba(0, 0, 0, 0.1);
+        border: #ccc solid 1px;
+        height: 170px;
+        overflow: hidden;
+        position: relative;
+        margin: 50px auto;
+        width: 90%;
+    }
+
+    .home_counting_cards_slide-track {
+        display: flex;
+        gap: 20px;
+        animation: home_counting_cards_scroll 30s linear infinite;
+    }
+
+    .home_counting_cards_slide {
+        flex: 0 0 auto;
+        width: 307px;
+        padding: 5px;
+        border-right: 1px solid;
+        border-left: 1px solid;
+    }
+
+    @keyframes home_counting_cards_scroll {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(calc(-100%));
+            /* Adjust this value for smooth scrolling */
+        }
+    }
+</style>
+
+
+<!-- RSE Home Page Running belt css .............  -->
+
+<style>
+.RSE_Home_running_belt {
+  overflow: hidden;
+  margin: 50px auto;
+  width: 90%;
+  background: #fff;
+  padding: 20px 0;
+  border: 1px solid #dcdcdc;
+}
+
+.RSE_Home_running_belt_track {
+  display: flex;
+  width: max-content;
+  animation: scrollLeft 30s linear infinite;
+}
+
+/* Individual circular card */
+.RSE_Home_running_belt_slide {
+  min-width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin: 0 15px;
+  background: radial-gradient(circle at center, #fef3d0, #f6c553);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #5b4e2d;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+
+.RSE_Home_running_belt_slide h1 {
+  font-size: 32px;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  margin: 0;
+}
+
+.RSE_Home_running_belt_slide p {
+  font-size: 20px;
+  text-align: center;
+  margin: 10px 0 0;
+  color: #000;
+  line-height: 1.3;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .RSE_Home_running_belt_slide {
+    min-width: 150px;
+    height: 150px;
+  }
+  .RSE_Home_running_belt_slide h1 {
+    font-size: 28px;
+  }
+  .RSE_Home_running_belt_slide p {
+    font-size: 14px;
+  }
+}
+</style>
+
+<!-- RSE Home Page Running belt HTML .............  -->
+
+<div class="RSE_Home_running_belt">
+  <div class="RSE_Home_running_belt_track">
+    <!-- Original slides -->
+    <div class="RSE_Home_running_belt_slide">
+      <h1>15+</h1>
+      <p>Years of Solar <br>Expertise</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>900 MW</h1>
+      <p>Solar Capacity <br> Installed</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>660+</h1>
+      <p>Happy Rooftop <br> Customers</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>700+</h1>
+      <p>Solar for Residential <br>Projects</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>660+</h1>
+      <p>Corporate <br> Partnerships</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>500+</h1>
+      <p>Happy Rooftop <br>Customers</p>
+    </div>
+
+    <!-- Duplicate slides for seamless loop -->
+    <div class="RSE_Home_running_belt_slide">
+      <h1>15+</h1>
+      <p>Years of Solar <br>Expertise</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>900 MW</h1>
+      <p>Solar Capacity <br> Installed</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>660+</h1>
+      <p>Happy Rooftop <br> Customers</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>700+</h1>
+      <p>Solar for Residential <br>Projects</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>660+</h1>
+      <p>Corporate <br> Partnerships</p>
+    </div>
+    <div class="RSE_Home_running_belt_slide">
+      <h1>500+</h1>
+      <p>Happy Rooftop <br>Customers</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+  <style>
+   .RSE_Home_page_3rd_section_wrapper {
+  width: 90%;
+  margin: 0 auto; /* This centers the div horizontally */
+  padding: 40px 0;
+}
+    .RSE_Home_page_3rd_section_container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 60px;
+    }
+
+    .RSE_Home_page_3rd_section_images {
+      position: relative;
+      width: 45%;
+      height: 440px;
+      flex-shrink: 0;
+    }
+
+    .RSE_Home_page_3rd_section_image-card {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+      transition: all 0.5s ease-in-out;
+    }
+
+    .RSE_Home_page_3rd_section_image-card img {
+      width: 100%;
+      height: 100%;
+      border: 7px solid #d4700d;
+      object-fit: cover;
+      display: block;
+    }
+
+    .RSE_layer1 { z-index: 3; }
+    .RSE_layer2 { top: 10px; left: 10px; z-index: 2; }
+    .RSE_layer3 { top: 20px; left: 20px; z-index: 1; }
+
+    .RSE_Home_page_3rd_section_content {
+      max-width: 100%;
+      flex: 1;
+    }
+
+    .RSE_Home_page_3rd_section_content h2 {
+      font-size: 32px;
+      margin-bottom: 16px;
+      font-weight: bold;
+      font-family: serif;
+    }
+
+    .RSE_Home_page_3rd_section_content p {
+      font-size: 24px;
+      line-height: 1.7;
+      color: #000000;
+      margin-bottom: 20px;
+    }
+
+    .RSE_Home_page_3rd_section_button {
+      background: linear-gradient(to right, #f26a21, #ffc251);
+      color: white;
+      border: none;
+      padding: 10px 22px;
+      font-size: 16px;
+      font-weight: 500;
+      border-radius: 22px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .RSE_Home_page_3rd_section_button:hover {
+      opacity: 0.9;
+    }
+
+    @media (max-width: 768px) {
+      .RSE_Home_page_3rd_section_container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+      }
+
+      .RSE_Home_page_3rd_section_images {
+        width: 95%;
+        height: 250px;
+      }
+
+      .RSE_Home_page_3rd_section_content h2 {
+        font-size: 24px;
+      }
+
+      .RSE_Home_page_3rd_section_content p {
+        font-size: 20px;
+      }
+    }
+  </style>
+
+
+  <div class="RSE_Home_page_3rd_section_wrapper">
+    <div class="RSE_Home_page_3rd_section_container">
+      <!-- Image Layers -->
+      <div class="RSE_Home_page_3rd_section_images">
+        <div class="RSE_Home_page_3rd_section_image-card RSE_layer1">
+          <img id="img1" src="/static/images/home_page/card_3.JPG" alt="Image 1" />
+        </div>
+        <div class="RSE_Home_page_3rd_section_image-card RSE_layer2">
+          <img id="img2" src="/static/images/home_page/card_5.JPG" alt="Image 2" />
+        </div>
+        <div class="RSE_Home_page_3rd_section_image-card RSE_layer3">
+          <img id="img3" src="/static/images/home_page/card_4.JPG" alt="Image 3" />
+        </div>
+      </div>
+
+      <!-- Text Section -->
+      <div class="RSE_Home_page_3rd_section_content">
+        <h2>Path to a Sustainable Tomorrow</h2>
+        <p>
+        For over 15 years, Rising Sun Electric has been at the forefront of the solar revolution,
+       delivering 900MW of clean energy across industrial, commercial, and residential landscapes
+       . With a mission to redefine energy solutions, we’ve empowered 15,000+ satisfied customers
+        to embrace renewable
+       power, transforming their spaces into sustainability hubs.
+        </p>
+        <p>
+        At Rising Sun Electric, we confidently power your world by combining 
+        innovation, d ependability, and customized solar solutions.
+        </p>
+        <button class="RSE_Home_page_3rd_section_button">Our Story</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const images = [
+      "/static/images/home_page/card_3.JPG",
+      "/static/images/home_page/card_4.JPG",
+      "/static/images/home_page/card_5.JPG",
+      "/static/images/home_page/card_3.JPG",
+      "/static/images/home_page/card_4.JPG"
+    ];
+
+    let index = 0;
+
+    setInterval(() => {
+      index = (index + 1) % images.length;
+      document.getElementById("img1").src = images[index];
+      document.getElementById("img2").src = images[(index + 1) % images.length];
+      document.getElementById("img3").src = images[(index + 2) % images.length];
+    }, 2000);
+  </script>
+
+
+
+
+<!-- RSE Home Page Service Cards HTML.... -->
+
+<div class="RSE_home_page_service_cards_container">
+  <h2 class="RSE_home_page_service_cards_title">Our Services</h2>
+  <div class="RSE_home_page_service_cards_wrapper">
+    
+    <div class="RSE_home_page_service_cards_card">
+      <div class="RSE_home_page_service_cards_inner">
+        <div class="RSE_home_page_service_cards_icon"><img src='/static/images/home_page/service1.png'></div>
+        <h5><a href='Industrial_service'>Industrial Solar Solutions</a></h5>
+        <p>
+        Providing large-scale solar installations to Industries in order to lower 
+        operating costs, improve efficiency,
+         and use modern technology to achieve social and environmental targets.
+        </p>
+      </div>
+    </div>
+
+    <div class="RSE_home_page_service_cards_card">
+      <div class="RSE_home_page_service_cards_inner">
+        <div class="RSE_home_page_service_cards_icon"><img src='/static/images/home_page/service2.png'></div>
+        <h5><a href='Commercial_Solar_Solutions'>Commercial Solar Solutions</a></h5>
+        <p>
+          Custom Solar Energy Systems for businesses,
+           delivering reliable power, reduced utility costs, 
+           and increased energy independence.
+        </p>
+      </div>
+    </div>
+
+    <div class="RSE_home_page_service_cards_card">
+      <div class="RSE_home_page_service_cards_inner">
+        <div class="RSE_home_page_service_cards_icon"><img src='/static/images/home_page/service3.png'></div>
+        <h5><a href='Residential_Solar_Solutions'>Residential Solar Solutions</a></h5>
+        <p>
+          In addition to reducing your electricity costs, 
+          Rising Sun Electric designs and installs solutions that
+           increase your home's value and energy independence.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- RSE Home Page Service Cards CSS.... -->
+
+<style>
+  .RSE_home_page_service_cards_container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 40px 0;
+    text-align: center;
+  }
+
+  .RSE_home_page_service_cards_title {
+    font-size: 2rem;
+    color: #242456;
+    font-weight: bold;
+    margin-bottom: 30px;
+  }
+
+  .RSE_home_page_service_cards_wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .RSE_home_page_service_cards_card {
+   background: linear-gradient(to bottom right, #fff 40%, #ff7e5f, #f88328);
+    border-radius: 10px;
+    padding: 2px;
+    width: 410px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+  }
+
+  .RSE_home_page_service_cards_inner {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    height: 100%;
+  }
+
+  .RSE_home_page_service_cards_icon {
+    font-size: 40px;
+    margin-bottom: -35px;
+  }
+  .RSE_home_page_service_cards_icon img{
+    width: 80px;
+  }
+
+  .RSE_home_page_service_cards_inner h5 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #242456;
+    margin-bottom: -10px;
+  }
+
+   .RSE_home_page_service_cards_inner h5 a{
+    font-size: 28px;
+    font-weight: 700;
+    color: #242456;
+    margin-bottom: -10px;
+    text-decoration: none;
+
+  }
+  
+
+  .RSE_home_page_service_cards_inner p {
+    font-size: 24px;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  @media screen and (max-width: 768px) {
+    .RSE_home_page_service_cards_card {
+      width: 100%;
+    }
+  }
+</style>
+
+
+
+
+
+
+
+
+<div class="RES_home_page_mission_vision_container">
+
+  <!-- Mission Section (Text Right) -->
+  <div class="RES_home_page_mission_vision_card RES_home_page_mission_vision_mission" style="background-image: url('/static/images/home_page/home_vision.png">
+    <div class="RES_home_page_mission_vision_overlay right">
+      <h5><span class="highlight">Our Mission</span></h5>
+      <p>
+        Our dedication to our stakeholders drives us to continuously improve the quality
+        of our services. We focus on delivering exceptional client service and are
+        strongly committed to creating value.
+      </p>
+    </div>
+  </div>
+
+  <!-- Vision Section (Text Left) -->
+  <div class="RES_home_page_mission_vision_card RES_home_page_mission_vision_vision" style="background-image: url('/static/images/home_page/home_mission.png">
+    <div class="RES_home_page_mission_vision_overlay left">
+      <h5><span class="highlight">Our Vision</span></h5>
+      <p>
+        Our vision is to deliver quality, affordable, and sustainable energy solutions
+        across markets, reducing carbon footprints and driving the adoption of
+        renewable energy for a greener planet.
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<style>
+  .RES_home_page_mission_vision_container {
+  width: 90%;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.RES_home_page_mission_vision_card {
+  position: relative;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.RES_home_page_mission_vision_overlay {
+  background: rgba(0, 32, 64, 0.7); /* semi-transparent dark background */
+  padding: 30px;
+  max-width: 600px;
+  color: white;
+  border-radius: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.RES_home_page_mission_vision_overlay.right {
+  margin-left: auto;
+  text-align: left;
+}
+
+.RES_home_page_mission_vision_overlay.left {
+  margin-right: auto;
+  text-align: left;
+}
+
+.RES_home_page_mission_vision_overlay h5 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.RES_home_page_mission_vision_overlay .highlight {
+  color: orange;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.RES_home_page_mission_vision_overlay p {
+  font-size: 24px;
+  line-height: 1.6;
+  color: #f0f0f0;
+}
+
+@media screen and (max-width: 768px) {
+  .RES_home_page_mission_vision_card {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .RES_home_page_mission_vision_overlay {
+    margin: 0;
+    padding: 20px;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .RES_home_page_mission_vision_overlay.left,
+  .RES_home_page_mission_vision_overlay.right {
+    text-align: center;
+  }
+}
+
+</style>
+
+
+
+
+
+<!--/* why choose us section HTML */ -->
+
+    <section class="risingsun_extra_cards_section">
+        <div class="risingsun_extra_cards_container">
+            <div class="risingsun_extra_card">
+                <div class="risingsun_extra_card_content">
+                    <div class="risingsun_extra_card_icon"
+                        style="padding-top: 7px; margin-top: -58px; margin-left: 135px;">
+                        <img src="https://cdn-icons-png.flaticon.com/256/14535/14535794.png" style="width: 70px;">
+                    </div>
+                    <h5 class="risingsun_extra_card_title"> Expertise you can trust </h5>
+                    <p class="risingsun_extra_card_text">
+                        Our goal is to advance the adoption of solar energy by
+                        providing innovative and reliable solutions. Whether it's a
+                        small commercial installation or a large industrial project,
+
+                    </p>
+                </div>
+            </div>
+            <div class="risingsun_extra_card">
+                <div class="risingsun_extra_card_content">
+                    <div class="risingsun_extra_card_icon"
+                        style="padding-top: 5px;  margin-top: -110px;    margin-left: 135px;">
+                        <img src="https://cdn-icons-png.flaticon.com/256/12238/12238209.png" style="width: 70px;">
+                    </div>
+                    <h5 class="risingsun_extra_card_title">End to End Solutions </h5>
+                    <p class="risingsun_extra_card_text">
+                        From consultation to installation and maintenance,
+                        we handle every aspect of your solar journey,
+                        ensuring a seamless and smooth experience.
+                    </p>
+                </div>
+            </div>
+            <div class="risingsun_extra_card">
+                <div class="risingsun_extra_card_content">
+                    <div class="risingsun_extra_card_icon"
+                        style="padding-top: 8px; margin-top: -110px;    margin-left: 135px;">
+                        <img src="https://cdn-icons-png.flaticon.com/256/4526/4526832.png" style="width: 70px;">
+                    </div>
+                    <h5 class="risingsun_extra_card_title">Unmatched Customer Servic</h5>
+                    <p class="risingsun_extra_card_text">
+                        Our team is always here for you, offering personalized support
+                        and expert guidance to guarantee a stress-free and smooth solar transition.
+
+
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div style="margin: 0 auto; width: 85%; margin-bottom: 74px; margin-top: -11px;">
+        <p style="text-align: right;"> <a href="why_rising_sun" style="background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+                                                 padding: 10px 30px;
+                                                 color: white;
+                                                 font-size: 19px;">Learn More <span
+                    style="font-size: 24px;">→</span></a></p>
+    </div>
+
+    <style>
+      
+
+.risingsun_extra_cards_section {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    padding: 50px 10px;
+    background-color: #ffffff;
+}
+
+.risingsun_extra_cards_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 65px;
+    width: 91%;
+}
+
+.risingsun_extra_card {
+    background-color: #fff;
+    border: 2px solid #f57c00;
+    /* Orange border */
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.risingsun_extra_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.risingsun_extra_card_icon {
+    background-color: #f57c00;
+    color: white;
+    font-size: 40px;
+    width: 70px;
+    height: 71px;
+    border-radius: 5px;
+    padding: 20px;
+    /* border-radius: 50%; */
+    /* margin-right: 20px; */
+    margin-left: 123px;
+    margin-top: -40px;
+
+}
+
+.risingsun_extra_card_content {
+    display: flex;
+    flex-direction: column;
+}
+
+.risingsun_extra_card_title {
+    font-size: 28px;
+    margin-top: 23px;
+    text-align: center;
+    color: #272164;
+    margin-bottom: 15px;
+}
+
+.risingsun_extra_card_text {
+    font-size:24px;
+    text-align: justify;
+    color: #282828;
+    hyphens: auto;
+    line-height: 34px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .risingsun_extra_cards_container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .risingsun_extra_card_text {
+        font-size: 1.1rem;
+        text-align: justify;
+        color: #282828;
+        hyphens: auto;
+        line-height: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .risingsun_extra_cards_container {
+        grid-template-columns: 1fr;
+    }
+    .risingsun_extra_card_text {
+        font-size: 1.1rem;
+        text-align: justify;
+        color: #282828;
+        hyphens: auto;
+        line-height: 30px;
+    }
+}
+    </style>
+
+
+
+
+
+
+
+
+
+
+<div class="RSE_home_page_value_cards_container">
+  <h3 class="RSE_home_page_value_cards_title">Our Clients</h3>
+  <div class="RSE_home_page_value_cards_slider_wrapper">
+    
+    <button class="RSE_home_page_value_cards_nav prev">&#8249;</button>
+
+    <div class="RSE_home_page_value_cards_slider" id="clientSlider">
+      <div class="RSE_home_page_value_cards_slide">
+        <img src="logo1.png" alt="Client 1" />
+      </div>
+      <div class="RSE_home_page_value_cards_slide">
+        <img src="logo2.png" alt="Client 2" />
+      </div>
+      <div class="RSE_home_page_value_cards_slide">
+        <img src="logo3.png" alt="Client 3" />
+      </div>
+      <div class="RSE_home_page_value_cards_slide">
+        <img src="logo3.png" alt="Client 3" />
+      </div>
+      <div class="RSE_home_page_value_cards_slide">
+        <img src="logo3.png" alt="Client 3" />
+      </div>
+      <div class="RSE_home_page_value_cards_slide">
+        <img src="logo3.png" alt="Client 3" />
+      </div>
+      <div class="RSE_home_page_value_cards_slide">
+        <img src="logo4.png" alt="Client 4" />
+      </div>
+      <div class="RSE_home_page_value_cards_slide">
+        <img src="logo5.png" alt="Client 5" />
+      </div>
+    </div>
+
+    <button class="RSE_home_page_value_cards_nav next">&#8250;</button>
+
+  </div>
+</div>
+
+<style>
+  .RSE_home_page_value_cards_container {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+  }
+
+  .RSE_home_page_value_cards_title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #272164;
+  }
+
+  .RSE_home_page_value_cards_slider_wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    padding: 40px 60px;
+  }
+
+  .RSE_home_page_value_cards_slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+  }
+
+  .RSE_home_page_value_cards_slider::-webkit-scrollbar {
+    display: none;
+  }
+
+  .RSE_home_page_value_cards_slide {
+    flex: 0 0 200px;
+    height: 120px;
+    background-color: #f5f5f5;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+
+  .RSE_home_page_value_cards_slide img {
+    max-width: 80%;
+    max-height: 80%;
+  }
+
+  .RSE_home_page_value_cards_nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: 1px solid black;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  .RSE_home_page_value_cards_nav.prev {
+    left: 10px;
+  }
+
+  .RSE_home_page_value_cards_nav.next {
+    right: 10px;
+  }
+
+  @media (max-width: 768px) {
+    .RSE_home_page_value_cards_slide {
+      flex: 0 0 150px;
+      height: 100px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .RSE_home_page_value_cards_slide {
+      flex: 0 0 120px;
+      height: 90px;
+    }
+  }
+</style>
+
+<script>
+  const slider = document.getElementById("clientSlider");
+  const prevBtn = document.querySelector(".RSE_home_page_value_cards_nav.prev");
+  const nextBtn = document.querySelector(".RSE_home_page_value_cards_nav.next");
+
+  prevBtn.addEventListener("click", () => {
+    slider.scrollBy({
+      left: -220,
+      behavior: "smooth"
+    });
+  });
+
+  nextBtn.addEventListener("click", () => {
+    slider.scrollBy({
+      left: 220,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+
+
+
+
+
+<div class="RSE_home_page_Values_section">
+  <h2 class="RSE_home_page_Values_heading">Our Values</h2>
+  
+  <div class="RSE_home_page_Values_cards_wrapper">
+
+    <!-- Value Card 1 -->
+    <div class="RSE_home_page_Values_card">
+      <img src="/static/images/home_page/value1.png" alt="Trust Image" class="RSE_home_page_Values_image">
+      <div class="RSE_home_page_Values_text">
+        <h3 class="RSE_home_page_Values_title">Trust and Professionalism</h3>
+        <p class="RSE_home_page_Values_description">
+          Trust is the backbone of any long-term partnership, which is based on our professionalism, honesty, and our focus on building mutually beneficial, long-term client relationships.
+        </p>
+      </div>
+    </div>
+
+    <!-- Value Card 2 -->
+    <div class="RSE_home_page_Values_card">
+      <img src="/static/images/home_page/value1.png" alt="Quality Image" class="RSE_home_page_Values_image">
+      <div class="RSE_home_page_Values_text">
+        <h3 class="RSE_home_page_Values_title">Safety and Quality</h3>
+        <p class="RSE_home_page_Values_description">
+          Trust is the backbone of any long-term partnership, which is based on our professionalism, honesty, and our focus on building mutually beneficial, long-term client relationships.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  .RSE_home_page_Values_section {
+    width: 92%;
+    max-width: 1300px;
+    margin: 40px auto;
+    text-align: center;
+  }
+
+  .RSE_home_page_Values_heading {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #272164;
+    margin-bottom: 30px;
+  }
+
+  .RSE_home_page_Values_cards_wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+  }
+
+  .RSE_home_page_Values_card {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 620px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    overflow: hidden;
+  }
+
+  .RSE_home_page_Values_image {
+    width: 35%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .RSE_home_page_Values_text {
+    padding: 20px;
+    width: 65%;
+    text-align: left;
+    color: #272164;
+  }
+
+  .RSE_home_page_Values_title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #272164;
+  }
+
+  .RSE_home_page_Values_description {
+    font-size: 22px;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  /* Medium Devices */
+  @media (max-width: 992px) {
+    .RSE_home_page_Values_card {
+      max-width: 90%;
+    }
+  }
+
+  /* Small Devices (Mobile) */
+  @media (max-width: 768px) {
+    .RSE_home_page_Values_card {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .RSE_home_page_Values_image {
+      width: 100%;
+      height: 200px;
+    }
+
+    .RSE_home_page_Values_text {
+      width: 90%;
+      text-align: center;
+    }
+
+    .RSE_home_page_Values_title {
+      font-size: 1.2rem;
+    }
+
+    .RSE_home_page_Values_description {
+      font-size: 0.95rem;
+    }
+  }
+</style>
+
+
+
+{% endblock %}

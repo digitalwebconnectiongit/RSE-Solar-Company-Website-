@@ -1,0 +1,189 @@
+/* nav bar  */
+
+    .risingsun-navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #ffffff;
+        color: #0000ff;
+        padding: 0.8em 1.5em;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 97%;
+        z-index: 1000;
+    }
+
+    /* Logo Styling */
+    .risingsun-navbar-logo img {
+        width: 170px;
+        height: auto;
+        transition: all 0.3s ease-in-out;
+    }
+
+    /* Menu Button for Mobile */
+    .risingsun-navbar-toggle {
+        display: none;
+        font-size: 1.8em;
+        color: #0000ff;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+        transition: color 0.3s;
+    }
+
+    .risingsun-navbar-toggle:hover {
+        color: #238524;
+    }
+
+    /* Main Menu Styling */
+    .risingsun-menu {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+    }
+
+    .risingsun-menu li a {
+        color: #242456;
+        font-size: 1.1em;
+        font-weight: bold;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: color 0.3s;
+        font-family: Arial, sans-serif;
+    }
+
+    .risingsun-menu li a:hover {
+        color: #000000;
+    }
+
+    /* Dropdown Menu */
+    .risingsun-dropdown {
+        border-top: 3px solid #e17408;
+        display: none;
+        width: 255px;
+        font-size: 19px;
+        position: absolute;
+        left: 0;
+        top: 100%;
+        background-color: #ffffff;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        list-style: none;
+        padding: 0.5em 0;
+        margin: 0;
+        z-index: 100;
+    }
+
+    .risingsun-dropdown li {
+        margin: 0;
+    }
+
+    .risingsun-dropdown li a {
+        display: block;
+        padding: 0.5em 1em;
+        color: #0000ff;
+        text-decoration: none;
+        font-size: 0.9em;
+        font-family: inherit;
+        transition: background-color 0.3s;
+    }
+
+    .risingsun-dropdown li a:hover {
+        background-color: #f0f0f0;
+    }
+
+    /* Show Dropdown on Hover */
+    .risingsun-menu .dropdown:hover .risingsun-dropdown {
+        display: block;
+    }
+
+    /* Position Dropdown for Parent Menu Items */
+    .risingsun-menu .dropdown {
+        position: relative;
+    }
+
+    /* Mobile and Tablet Responsive Styles */
+    @media (max-width: 1024px) {
+        .risingsun-navbar {
+            padding: 0.6em 1em;
+        }
+
+        .risingsun-navbar-logo img {
+            width: 140px;
+        }
+
+        .risingsun-navbar-toggle {
+            display: block;
+        }
+
+        .risingsun-menu {
+            display: none;
+            border-top: 3px solid orangered;
+            flex-direction: column;
+            position: absolute;
+            top: 78%;
+            left: 0;
+            background-color: #ffffff;
+            width: 100%;
+            padding: 1em;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            z-index: 100;
+        }
+
+        .risingsun-menu.active {
+            display: flex;
+        }
+
+        .risingsun-menu li {
+            margin-bottom: 0.8em;
+        }
+
+        .risingsun-dropdown {
+            position: static;
+            box-shadow: none;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .risingsun-navbar-logo img {
+            width: 120px;
+        }
+
+        .risingsun-navbar-toggle {
+            font-size: 1.5em;
+        }
+
+        .risingsun-menu li a {
+            font-size: 0.9em;
+        }
+        
+    .risingsun-navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #ffffff;
+        color: #0000ff;
+        padding: 0.8em 1.5em;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 92%;
+        z-index: 1000;
+    }
+    }
+
+    @media (max-width: 480px) {
+        .risingsun-navbar-logo img {
+            width: 100px;
+        }
+
+        .risingsun-navbar-toggle {
+            font-size: 1.2em;
+        }
+
+        .risingsun-menu li a {
+            font-size: 1em;
+        }
+    }

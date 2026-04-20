@@ -1,0 +1,1172 @@
+
+/* <!-- Updated Rising Sun Top New Home Page Slider CSS --> */
+
+    .RSE_Home_top_Video_slider_mainwrapper {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f0f0f0;
+        overflow: hidden;
+    }
+
+    .RSE_Home_top_Video_slider_container {
+        width: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .RSE_Home_top_Video_slider_slider {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .RSE_Home_top_Video_slider_slide {
+        flex: 0 0 100%;
+        width: 100%;
+        position: relative;
+    }
+
+    .RSE_Home_top_Video_slider_slide video {
+        width: 100%;
+        height: auto;
+        max-height: 700px;
+        object-fit: cover;
+    }
+
+    .RSE_Home_top_Video_slider_overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+
+    .RSE_Home_top_Video_slider_content {
+        position: absolute;
+        bottom: 15%;
+        left: 5%;
+        color: white;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+        z-index: 2;
+    }
+
+    .RSE_Home_top_Video_slider_content h2 {
+        margin: 0;
+        font-size: 3vw;
+    }
+
+    .RSE_Home_top_Video_slider_content p {
+        margin: 5px 16px;
+        line-height: 0.5;
+        font-size: 1.7vw;
+    }
+
+    .RSE_Home_top_Video_slider_btn {
+        padding: 10px;
+        font-size: 1.2vw;
+        width: 220px;
+        margin: 10px 5px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .RSE_Home_top_Video_slider_btn_inquire {
+        background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+        color: #fff;
+    }
+
+    .RSE_Home_top_Video_slider_btn_learnmore {
+        background: #fff;
+        color: #000;
+    }
+
+    @media screen and (max-width: 1024px) {
+        .RSE_Home_top_Video_slider_content {
+            bottom: 12%;
+        }
+
+        .RSE_Home_top_Video_slider_content h2 {
+            font-size: 4vw;
+        }
+
+        .RSE_Home_top_Video_slider_content p {
+            font-size: 2vw;
+        }
+
+        .RSE_Home_top_Video_slider_btn {
+            font-size: 1.8vw;
+            width: 140px;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        .RSE_Home_top_Video_slider_slide video {
+            max-height: 400px;
+        }
+
+        .RSE_Home_top_Video_slider_content {
+            bottom: 10%;
+        }
+
+        .RSE_Home_top_Video_slider_content h2 {
+            font-size: 5vw;
+        }
+
+        .RSE_Home_top_Video_slider_content p {
+            font-size: 2.5vw;
+        }
+
+        .RSE_Home_top_Video_slider_btn {
+            font-size: 2.5vw;
+            width: 130px;
+        }
+    }
+
+    @media screen and (max-width: 480px) {
+        .RSE_Home_top_Video_slider_slide video {
+            max-height: 300px;
+        }
+
+        .RSE_Home_top_Video_slider_slide {
+            margin-top: 75px;
+        }
+
+        .RSE_Home_top_Video_slider_content {
+            bottom: 5%;
+        }
+
+        .RSE_Home_top_Video_slider_content h2 {
+            font-size: 4vw;
+        }
+        .RSE_Home_top_Video_slider_content h1 {
+            font-size: 4vw;
+        }
+
+
+        .RSE_Home_top_Video_slider_content p {
+            font-size: 3vw;
+        }
+
+        .RSE_Home_top_Video_slider_btn {
+            font-size: 3.5vw;
+            width: 120px;
+        }
+    }
+
+
+
+
+
+
+    
+/* <!-- Rising Sun Home Page Running Belt Cards CSS --> */
+
+    .home_counting_cards_slider {
+        background: white;
+        margin-top: 60px;
+        box-shadow: 1px 1px 21px rgba(0, 0, 0, 0.1);
+        border: #ccc solid 1px;
+        height: 170px;
+        overflow: hidden;
+        position: relative;
+        margin: 50px auto;
+        width: 90%;
+    }
+
+    .home_counting_cards_slide-track {
+        display: flex;
+        gap: 20px;
+        animation: home_counting_cards_scroll 30s linear infinite;
+    }
+
+    .home_counting_cards_slide {
+        flex: 0 0 auto;
+        width: 307px;
+        padding: 5px;
+        border-right: 1px solid;
+        border-left: 1px solid;
+    }
+
+    @keyframes home_counting_cards_scroll {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(calc(-100%));
+            /* Adjust this value for smooth scrolling */
+        }
+    }
+
+
+
+/* <!-- RSE Home Page Running belt css .............  --> */
+
+.RSE_Home_running_belt {
+  overflow: hidden;
+  margin: 50px auto;
+  width: 90%;
+  background: #fff;
+  padding: 20px 0;
+  border: 1px solid #dcdcdc;
+}
+
+.RSE_Home_running_belt_track {
+  display: flex;
+  width: max-content;
+  animation: scrollLeft 30s linear infinite;
+}
+
+/* Individual circular card */
+.RSE_Home_running_belt_slide {
+  min-width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin: 0 15px;
+  background: radial-gradient(circle at center, #fef3d0, #f6c553);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #5b4e2d;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+
+.RSE_Home_running_belt_slide h1 {
+  font-size: 32px;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  margin: 0;
+}
+
+.RSE_Home_running_belt_slide p {
+  font-size: 20px;
+  text-align: center;
+  margin: 10px 0 0;
+  color: #000;
+  line-height: 1.3;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .RSE_Home_running_belt_slide {
+    min-width: 150px;
+    height: 150px;
+  }
+  .RSE_Home_running_belt_slide h1 {
+    font-size: 28px;
+  }
+  .RSE_Home_running_belt_slide p {
+    font-size: 14px;
+  }
+}
+
+
+
+
+
+
+   .RSE_Home_page_3rd_section_wrapper {
+  width: 90%;
+  margin: 0 auto; /* This centers the div horizontally */
+  padding: 40px 0;
+}
+    .RSE_Home_page_3rd_section_container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 60px;
+    }
+
+    .RSE_Home_page_3rd_section_images {
+      position: relative;
+      width: 45%;
+      height: 440px;
+      flex-shrink: 0;
+    }
+
+    .RSE_Home_page_3rd_section_image-card {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+      transition: all 0.5s ease-in-out;
+    }
+
+    .RSE_Home_page_3rd_section_image-card img {
+      width: 100%;
+      height: 100%;
+      border: 7px solid #d4700d;
+      object-fit: cover;
+      display: block;
+    }
+
+    .RSE_layer1 { z-index: 3; }
+    .RSE_layer2 { top: 10px; left: 10px; z-index: 2; }
+    .RSE_layer3 { top: 20px; left: 20px; z-index: 1; }
+
+    .RSE_Home_page_3rd_section_content {
+      max-width: 100%;
+      flex: 1;
+    }
+
+    .RSE_Home_page_3rd_section_content h2 {
+      font-size: 32px;
+      margin-bottom: 16px;
+      font-weight: bold;
+      font-family: serif;
+    }
+
+    .RSE_Home_page_3rd_section_content p {
+      font-size: 24px;
+      line-height: 1.7;
+      color: #000000;
+      margin-bottom: 20px;
+    }
+
+    .RSE_Home_page_3rd_section_button {
+      background: linear-gradient(to right, #f26a21, #ffc251);
+      color: white;
+      border: none;
+      padding: 10px 22px;
+      font-size: 16px;
+      font-weight: 500;
+      border-radius: 22px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .RSE_Home_page_3rd_section_button:hover {
+      opacity: 0.9;
+    }
+
+    @media (max-width: 768px) {
+      .RSE_Home_page_3rd_section_container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+      }
+
+      .RSE_Home_page_3rd_section_images {
+        width: 95%;
+        height: 250px;
+      }
+
+      .RSE_Home_page_3rd_section_content h2 {
+        font-size: 24px;
+      }
+
+      .RSE_Home_page_3rd_section_content p {
+        font-size: 20px;
+      }
+    }
+
+
+
+
+
+    
+/* <!-- RSE Home Page Service Cards CSS.... --> */
+
+  .RSE_home_page_service_cards_container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 40px 0;
+    text-align: center;
+  }
+
+  .RSE_home_page_service_cards_title {
+    font-size: 2rem;
+    color: #242456;
+    font-weight: bold;
+    margin-bottom: 30px;
+  }
+
+  .RSE_home_page_service_cards_wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .RSE_home_page_service_cards_card {
+   background: linear-gradient(to bottom right, #fff 40%, #ff7e5f, #f88328);
+    border-radius: 10px;
+    padding: 2px;
+    width: 430px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+  }
+
+  .RSE_home_page_service_cards_inner {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    height: 100%;
+  }
+
+  .RSE_home_page_service_cards_icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+  }
+  .RSE_home_page_service_cards_icon img{
+    width: 80px;
+  }
+
+  .RSE_home_page_service_cards_inner h5 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #242456;
+    margin-bottom: 10px;
+  }
+
+   .RSE_home_page_service_cards_inner h5 a{
+    font-size: 28px;
+    font-weight: 700;
+    color: #242456;
+    margin-bottom: 10px;
+    text-decoration: none;
+
+  }
+  
+
+  .RSE_home_page_service_cards_inner p {
+    font-size: 24px;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  @media screen and (max-width: 768px) {
+    .RSE_home_page_service_cards_card {
+      width: 100%;
+    }
+  }
+
+
+
+
+/* RSE home Pahe Mission section Cs ....  */
+
+  .RES_home_page_mission_vision_container {
+  width: 90%;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.RES_home_page_mission_vision_card {
+  position: relative;
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.RES_home_page_mission_vision_overlay {
+  background: rgba(0, 32, 64, 0.7); /* semi-transparent dark background */
+  padding: 30px;
+  max-width: 600px;
+  color: white;
+  border-radius: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.RES_home_page_mission_vision_overlay.right {
+  margin-left: auto;
+  text-align: left;
+}
+
+.RES_home_page_mission_vision_overlay.left {
+  margin-right: auto;
+  text-align: left;
+}
+
+.RES_home_page_mission_vision_overlay h5 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.RES_home_page_mission_vision_overlay .highlight {
+  color: orange;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.RES_home_page_mission_vision_overlay p {
+  font-size: 24px;
+  line-height: 1.6;
+  color: #f0f0f0;
+}
+
+@media screen and (max-width: 768px) {
+  .RES_home_page_mission_vision_card {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .RES_home_page_mission_vision_overlay {
+    margin: 0;
+    padding: 20px;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .RES_home_page_mission_vision_overlay.left,
+  .RES_home_page_mission_vision_overlay.right {
+    text-align: center;
+  }
+}
+
+
+
+
+
+      
+.risingsun_extra_cards_section {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    padding: 50px 10px;
+    background-color: #ffffff;
+}
+
+.risingsun_extra_cards_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 65px;
+    width: 91%;
+}
+
+.risingsun_extra_card {
+    background-color: #fff;
+    border: 2px solid #f57c00;
+    /* Orange border */
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.risingsun_extra_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.risingsun_extra_card_icon {
+    background-color: #f57c00;
+    color: white;
+    font-size: 40px;
+    width: 70px;
+    height: 71px;
+    border-radius: 5px;
+    padding: 20px;
+    /* border-radius: 50%; */
+    /* margin-right: 20px; */
+    margin-left: 123px;
+    margin-top: -40px;
+
+}
+
+.risingsun_extra_card_content {
+    display: flex;
+    flex-direction: column;
+}
+
+.risingsun_extra_card_title {
+    font-size: 28px;
+    margin-top: 23px;
+    text-align: center;
+    color: #272164;
+    margin-bottom: -15px;
+}
+
+.risingsun_extra_card_text {
+    font-size:24px;
+    text-align: justify;
+    color: #282828;
+    hyphens: auto;
+    line-height: 34px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .risingsun_extra_cards_container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .risingsun_extra_card_text {
+        font-size: 1.1rem;
+        text-align: justify;
+        color: #282828;
+        hyphens: auto;
+        line-height: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .risingsun_extra_cards_container {
+        grid-template-columns: 1fr;
+    }
+    .risingsun_extra_card_text {
+        font-size: 1.1rem;
+        text-align: justify;
+        color: #282828;
+        hyphens: auto;
+        line-height: 30px;
+    }
+}
+ 
+
+
+
+
+  .RSE_home_page_value_cards_container {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+  }
+
+  .RSE_home_page_value_cards_title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #272164;
+  }
+
+  .RSE_home_page_value_cards_slider_wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    padding: 40px 60px;
+  }
+
+  .RSE_home_page_value_cards_slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+  }
+
+  .RSE_home_page_value_cards_slider::-webkit-scrollbar {
+    display: none;
+  }
+
+  .RSE_home_page_value_cards_slide {
+    flex: 0 0 200px;
+    height: 120px;
+    background-color: #f5f5f5;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+
+  .RSE_home_page_value_cards_slide img {
+    max-width: 80%;
+    max-height: 80%;
+  }
+
+  .RSE_home_page_value_cards_nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: 1px solid black;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  .RSE_home_page_value_cards_nav.prev {
+    left: 10px;
+  }
+
+  .RSE_home_page_value_cards_nav.next {
+    right: 10px;
+  }
+
+  @media (max-width: 768px) {
+    .RSE_home_page_value_cards_slide {
+      flex: 0 0 150px;
+      height: 100px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .RSE_home_page_value_cards_slide {
+      flex: 0 0 120px;
+      height: 90px;
+    }
+  }
+
+
+
+.risingsun_extra_cards_section {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    padding: 50px 10px;
+    background-color: #ffffff;
+}
+
+.risingsun_extra_cards_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 65px;
+    width: 91%;
+}
+
+.risingsun_extra_card {
+    background-color: #fff;
+    border: 2px solid #f57c00;
+    /* Orange border */
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.risingsun_extra_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.risingsun_extra_card_icon {
+    background-color: #f57c00;
+    color: white;
+    font-size: 40px;
+    width: 70px;
+    height: 71px;
+    border-radius: 5px;
+    padding: 20px;
+    /* border-radius: 50%; */
+    /* margin-right: 20px; */
+    margin-left: 123px;
+    margin-top: -40px;
+
+}
+
+.risingsun_extra_card_content {
+    display: flex;
+    flex-direction: column;
+}
+
+.risingsun_extra_card_title {
+    font-size: 28px;
+    margin-top: 23px;
+    text-align: center;
+    color: #272164;
+    margin-bottom: -15px;
+}
+
+.risingsun_extra_card_text {
+    font-size:24px;
+    text-align: justify;
+    color: #282828;
+    hyphens: auto;
+    line-height: 34px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .risingsun_extra_cards_container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .risingsun_extra_card_text {
+        font-size: 1.1rem;
+        text-align: justify;
+        color: #282828;
+        hyphens: auto;
+        line-height: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .risingsun_extra_cards_container {
+        grid-template-columns: 1fr;
+    }
+    .risingsun_extra_card_text {
+        font-size: 1.1rem;
+        text-align: justify;
+        color: #282828;
+        hyphens: auto;
+        line-height: 30px;
+    }
+}
+
+
+
+
+  .RSE_home_page_value_cards_container {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+  }
+
+  .RSE_home_page_value_cards_title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #272164;
+  }
+
+  .RSE_home_page_value_cards_slider_wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    padding: 40px 60px;
+  }
+
+  .RSE_home_page_value_cards_slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+  }
+
+  .RSE_home_page_value_cards_slider::-webkit-scrollbar {
+    display: none;
+  }
+
+  .RSE_home_page_value_cards_slide {
+    flex: 0 0 200px;
+    height: 120px;
+    background-color: #f5f5f5;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+
+  .RSE_home_page_value_cards_slide img {
+    max-width: 80%;
+    max-height: 80%;
+  }
+
+  .RSE_home_page_value_cards_nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: 1px solid black;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  .RSE_home_page_value_cards_nav.prev {
+    left: 10px;
+  }
+
+  .RSE_home_page_value_cards_nav.next {
+    right: 10px;
+  }
+
+  @media (max-width: 768px) {
+    .RSE_home_page_value_cards_slide {
+      flex: 0 0 150px;
+      height: 100px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .RSE_home_page_value_cards_slide {
+      flex: 0 0 120px;
+      height: 90px;
+    }
+  }
+
+
+
+
+
+  .RSE_home_page_Values_section {
+    width: 92%;
+    max-width: 1300px;
+    margin: 40px auto;
+    text-align: center;
+  }
+
+  .RSE_home_page_Values_heading {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #272164;
+    margin-bottom: 30px;
+  }
+
+  .RSE_home_page_Values_cards_wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+  }
+
+  .RSE_home_page_Values_card {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 630px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    overflow: hidden;
+  }
+
+  .RSE_home_page_Values_image {
+    width: 35%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .RSE_home_page_Values_text {
+    padding: 20px;
+    width: 65%;
+    text-align: left;
+    color: #272164;
+  }
+
+  .RSE_home_page_Values_title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #272164;
+  }
+
+  .RSE_home_page_Values_description {
+    font-size: 22px;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  /* Medium Devices */
+  @media (max-width: 992px) {
+    .RSE_home_page_Values_card {
+      max-width: 90%;
+    }
+  }
+
+  /* Small Devices (Mobile) */
+  @media (max-width: 768px) {
+    .RSE_home_page_Values_card {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .RSE_home_page_Values_image {
+      width: 100%;
+      height: 200px;
+    }
+
+    .RSE_home_page_Values_text {
+      width: 90%;
+      text-align: center;
+    }
+
+    .RSE_home_page_Values_title {
+      font-size: 1.2rem;
+    }
+
+    .RSE_home_page_Values_description {
+      font-size: 20px;
+    }
+  }
+
+
+
+
+
+/* <!-- RSE Home Page Contact Form ....... --> */
+
+
+
+        ._risingsun_contact_form_box {
+            width: 90%;
+            margin: 50px auto;
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: flex-start;
+            gap: 30px;
+            background: #fff;
+            border: 1px solid;
+            border-radius: 8px;
+            overflow: hidden;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Left Section (Text Content) */
+        ._risingsun_contact_form_content {
+            flex: 1 1 50%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        ._risingsun_contact_form_heading {
+            font-size: 2.3rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        ._risingsun_contact_form_paragraph {
+            color: #555;
+            font-size: 22px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        ._risingsun_contact_form_get_btn {
+            padding: 10px 60px;
+            border: 2px solid #F1A722;
+            font-weight: 600;
+            font-size: 19px;
+            border-radius: 8px;
+            background: #fff;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        ._risingsun_contact_form_get_btn:hover {
+            background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+            color: #fff;
+            border-color: #000;
+        }
+
+        /* Right Section (Form) */
+        ._risingsun_contact_form_form_section {
+            flex: 1 1 30%;
+            padding: 25px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+            border-radius: 8px;
+            background: #ffffff;
+            box-sizing: border-box;
+        }
+
+        ._risingsun_contact_form_label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 20px;
+            color: #191919;
+        }
+
+        ._risingsun_contact_form_input,
+        ._risingsun_contact_form_textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        ._risingsun_contact_form_textarea {
+            resize: none;
+            height: 100px;
+        }
+
+        ._risingsun_contact_form_button {
+            background: linear-gradient(180deg, #FDC115 0%, #EE5F3C 100%);
+            color: white;
+            padding: 13px 21px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 20px;
+            width: 500px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        ._risingsun_contact_form_button:hover {
+            background: linear-gradient(180deg, #d49e08 0%, #ea532d 100%);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            ._risingsun_contact_form_box {
+                flex-wrap: wrap;
+            }
+
+            ._risingsun_contact_form_content,
+            ._risingsun_contact_form_form_section {
+                flex: 1 1 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            ._risingsun_contact_form_box {
+                width: 95%;
+            }
+
+            ._risingsun_contact_form_heading {
+                font-size: 24px;
+            }
+
+            ._risingsun_contact_form_input,
+            ._risingsun_contact_form_textarea {
+                font-size: 14px;
+                padding: 8px;
+            }
+
+            ._risingsun_contact_form_button {
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            ._risingsun_contact_form_box {
+                width: 100%;
+                padding: 10px;
+            }
+
+            ._risingsun_contact_form_heading {
+                font-size: 20px;
+            }
+
+            ._risingsun_contact_form_input,
+            ._risingsun_contact_form_textarea {
+                font-size: 12px;
+            }
+
+            ._risingsun_contact_form_button {
+                font-size: 14px;
+                padding: 8px;
+                width: 200px;
+            }
+        }
